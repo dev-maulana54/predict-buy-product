@@ -1,0 +1,1001 @@
+﻿Customer_ID,Age,Gender,Monthly_Income_IDR,Website_Visits_30D,Avg_Session_Minutes,Products_Viewed_30D,Cart_Additions_30D,Previous_Purchases,Days_Since_Last_Purchase,Discount_Used,Email_Opened_30D,Ad_Clicked_30D,Device,Membership,Region,Purchased
+CUST-0001,58,Male,4700000,9,6.5,8,8,3,174,No,8,1,Mobile,Basic,Jawa Barat,1
+CUST-0002,30,Female,7900000,19,7.2,9,9,5,179,Yes,4,2,Mobile,Silver,Jawa Barat,1
+CUST-0003,24,Female,17400000,20,6.9,12,11,14,138,Yes,6,1,Mobile,Silver,Kalimantan,1
+CUST-0004,32,Female,22600000,28,6.3,26,6,8,117,No,5,2,Mobile,Basic,Sumatra,1
+CUST-0005,59,Male,12900000,6,12.4,10,2,14,98,Yes,10,8,Mobile,Basic,Jabodetabek,1
+CUST-0006,35,Male,7800000,19,19.5,29,3,15,102,No,10,7,Mobile,Basic,Sumatra,1
+CUST-0007,45,Female,9600000,5,11.9,3,3,1,29,Yes,2,6,Mobile,Basic,Bali,0
+CUST-0008,18,Male,14100000,18,16.9,50,5,3,76,Yes,7,0,Tablet,Gold,Sumatra,0
+CUST-0009,29,Male,18000000,10,18.8,21,9,6,40,Yes,2,8,Tablet,Gold,Jabodetabek,1
+CUST-0010,41,Female,8100000,8,19.5,6,1,15,18,No,8,2,Mobile,Basic,Jawa Tengah,1
+CUST-0011,56,Female,21300000,30,12.6,40,11,9,103,No,10,5,Mobile,Basic,Jawa Barat,1
+CUST-0012,53,Male,12600000,1,3.0,3,0,7,18,No,5,1,Mobile,Basic,Bali,0
+CUST-0013,26,Female,8200000,16,18.1,20,1,3,169,Yes,6,6,Mobile,Silver,Jawa Barat,1
+CUST-0014,24,Male,7600000,18,10.7,36,2,8,119,Yes,1,7,Desktop,Gold,Jawa Barat,1
+CUST-0015,52,Male,21600000,30,16.9,45,2,13,125,No,6,0,Mobile,Basic,Sulawesi,1
+CUST-0016,45,Female,7100000,10,6.0,6,6,17,16,No,0,0,Mobile,Basic,Jawa Tengah,1
+CUST-0017,50,Male,17500000,3,13.7,4,4,3,146,Yes,9,0,Mobile,Basic,Kalimantan,0
+CUST-0018,33,Female,10000000,22,14.7,40,5,2,3,No,9,1,Mobile,Basic,Sumatra,1
+CUST-0019,40,Male,18300000,12,7.3,20,8,9,157,No,12,8,Mobile,Silver,Sumatra,0
+CUST-0020,34,Male,18600000,24,12.8,29,4,6,88,Yes,10,4,Mobile,Basic,Jabodetabek,1
+CUST-0021,45,Female,5200000,11,17.3,25,4,5,114,No,6,8,Mobile,Basic,Jawa Tengah,0
+CUST-0022,27,Female,6700000,10,9.0,30,0,11,54,No,10,1,Mobile,Basic,Sulawesi,0
+CUST-0023,27,Male,17900000,26,18.1,65,0,5,86,No,6,3,Mobile,Silver,Jawa Barat,1
+CUST-0024,30,Female,9400000,27,17.8,42,3,0,288,Yes,5,4,Desktop,Gold,Sumatra,1
+CUST-0025,50,Female,14100000,27,12.5,16,1,8,46,No,4,0,Mobile,Basic,Kalimantan,1
+CUST-0026,54,Male,8300000,23,10.4,44,12,17,176,No,11,3,Mobile,Basic,Kalimantan,1
+CUST-0027,60,Male,14800000,10,11.9,26,6,10,104,No,8,2,Mobile,Silver,Sulawesi,0
+CUST-0028,37,Female,12000000,1,7.7,1,1,18,156,No,7,7,Mobile,Basic,Bali,0
+CUST-0029,28,Male,8600000,22,14.5,32,1,7,173,Yes,12,3,Mobile,Basic,Bali,1
+CUST-0030,58,Male,14700000,13,11.6,21,2,0,348,No,12,1,Desktop,Basic,Bali,1
+CUST-0031,33,Male,10700000,26,11.0,53,12,14,157,No,8,6,Desktop,Basic,Jawa Tengah,1
+CUST-0032,33,Female,15600000,17,11.4,23,4,14,20,No,3,4,Mobile,Gold,Jawa Barat,1
+CUST-0033,32,Female,14300000,23,5.9,37,6,10,139,No,0,3,Desktop,Basic,Jabodetabek,1
+CUST-0034,18,Female,8800000,13,19.0,32,8,17,155,No,7,3,Mobile,Basic,Sulawesi,1
+CUST-0035,43,Male,17300000,30,4.1,83,0,12,152,No,0,1,Mobile,Basic,Bali,1
+CUST-0036,47,Female,9300000,29,9.3,67,4,2,121,Yes,8,0,Tablet,Basic,Jawa Barat,1
+CUST-0037,59,Male,15400000,8,5.6,4,4,4,62,Yes,10,1,Mobile,Basic,Sumatra,0
+CUST-0038,25,Male,21400000,4,13.4,6,6,12,102,No,3,1,Mobile,Silver,Jawa Timur,1
+CUST-0039,37,Male,16300000,19,17.5,31,8,13,170,Yes,8,5,Mobile,Basic,Bali,1
+CUST-0040,47,Male,10500000,24,12.2,53,4,17,124,No,11,4,Mobile,Basic,Jawa Barat,1
+CUST-0041,46,Male,15300000,19,14.0,33,5,0,246,No,2,7,Mobile,Silver,Kalimantan,0
+CUST-0042,53,Male,11600000,7,3.3,16,7,17,62,No,10,7,Mobile,Basic,Sumatra,1
+CUST-0043,33,Female,13800000,12,11.2,22,5,13,141,Yes,11,7,Mobile,Basic,Jawa Barat,1
+CUST-0044,29,Male,7900000,16,7.2,45,12,16,153,Yes,1,3,Mobile,Basic,Sumatra,1
+CUST-0045,52,Male,8500000,2,12.8,6,2,15,27,No,9,4,Mobile,Basic,Jawa Tengah,0
+CUST-0046,25,Male,10000000,3,13.3,1,1,4,145,No,1,3,Mobile,Silver,Jawa Timur,0
+CUST-0047,42,Female,19200000,10,19.1,18,4,18,159,Yes,11,1,Tablet,Basic,Jawa Timur,1
+CUST-0048,53,Male,7100000,14,10.7,37,4,1,60,Yes,4,7,Mobile,Basic,Sumatra,1
+CUST-0049,58,Male,10300000,18,6.1,18,4,4,19,Yes,12,4,Mobile,Silver,Sumatra,1
+CUST-0050,43,Female,11300000,16,10.5,46,0,13,83,No,0,1,Mobile,Silver,Jabodetabek,0
+CUST-0051,35,Male,15600000,6,11.1,17,4,5,150,Yes,7,1,Mobile,Basic,Kalimantan,0
+CUST-0052,49,Female,13800000,13,18.2,8,7,2,81,Yes,1,6,Desktop,Silver,Jabodetabek,0
+CUST-0053,52,Female,10200000,7,12.1,18,10,14,14,Yes,8,2,Desktop,Basic,Bali,1
+CUST-0054,33,Male,8900000,1,12.8,1,1,3,119,No,10,2,Mobile,Silver,Sumatra,1
+CUST-0055,48,Female,8200000,18,4.5,21,9,16,35,No,4,6,Mobile,Silver,Sumatra,1
+CUST-0056,55,Female,17900000,15,12.5,29,5,17,140,Yes,5,3,Tablet,Basic,Sulawesi,1
+CUST-0057,44,Male,9000000,16,16.0,32,6,4,127,No,2,8,Tablet,Basic,Jawa Barat,1
+CUST-0058,47,Male,14800000,14,19.4,16,1,15,68,Yes,11,6,Mobile,Gold,Sulawesi,0
+CUST-0059,58,Female,18100000,2,14.2,2,2,9,59,No,6,1,Desktop,Silver,Jawa Barat,0
+CUST-0060,20,Female,16300000,10,8.8,18,2,7,136,Yes,10,2,Mobile,Basic,Sulawesi,1
+CUST-0061,33,Female,19300000,5,6.3,12,4,14,66,No,12,7,Desktop,Silver,Jawa Tengah,0
+CUST-0062,37,Female,14200000,15,18.8,19,6,15,28,Yes,9,5,Mobile,Gold,Sumatra,1
+CUST-0063,60,Female,8500000,19,19.2,56,0,15,74,No,3,5,Mobile,Basic,Sumatra,1
+CUST-0064,26,Male,19000000,21,2.3,60,7,1,149,Yes,2,1,Desktop,Basic,Sulawesi,1
+CUST-0065,26,Female,11800000,30,7.1,36,4,15,76,No,5,1,Mobile,Basic,Jawa Timur,0
+CUST-0066,53,Female,6200000,13,1.8,13,7,11,173,No,4,6,Desktop,Gold,Jawa Barat,0
+CUST-0067,48,Male,13100000,18,8.2,48,3,2,163,No,11,4,Mobile,Basic,Jabodetabek,1
+CUST-0068,24,Male,18500000,5,9.5,7,7,17,108,No,11,2,Desktop,Silver,Bali,0
+CUST-0069,35,Male,14200000,7,10.6,10,5,3,176,Yes,10,5,Mobile,Basic,Jawa Barat,1
+CUST-0070,31,Male,5400000,11,6.5,9,9,18,53,Yes,12,8,Mobile,Basic,Jawa Timur,1
+CUST-0071,27,Male,8600000,5,21.7,10,4,5,29,No,0,2,Mobile,Silver,Jawa Timur,1
+CUST-0072,26,Female,11700000,24,2.8,40,12,11,132,No,7,8,Mobile,Silver,Sumatra,1
+CUST-0073,19,Male,24300000,28,9.7,27,7,14,19,No,5,2,Mobile,Basic,Kalimantan,1
+CUST-0074,50,Female,6300000,23,3.8,52,10,17,56,Yes,3,6,Mobile,Basic,Sulawesi,1
+CUST-0075,38,Female,9000000,9,9.2,8,8,15,18,Yes,1,1,Mobile,Silver,Kalimantan,1
+CUST-0076,53,Female,13900000,14,8.7,34,11,1,74,No,5,1,Mobile,Basic,Bali,1
+CUST-0077,24,Female,17400000,12,3.9,14,9,7,110,No,12,8,Mobile,Gold,Sumatra,1
+CUST-0078,39,Female,3800000,28,4.4,65,1,4,163,No,1,8,Mobile,Basic,Kalimantan,1
+CUST-0079,37,Female,15900000,19,13.7,12,2,5,159,Yes,1,4,Mobile,Basic,Bali,1
+CUST-0080,40,Female,6500000,22,15.4,42,8,9,12,Yes,9,0,Mobile,Basic,Jawa Timur,1
+CUST-0081,34,Female,9100000,1,11.7,2,2,4,98,No,3,8,Mobile,Silver,Kalimantan,1
+CUST-0082,19,Female,19600000,28,7.9,68,9,12,164,Yes,1,6,Mobile,Basic,Bali,1
+CUST-0083,41,Male,10500000,4,6.5,11,6,16,21,Yes,4,5,Mobile,Silver,Jawa Barat,1
+CUST-0084,40,Female,14900000,27,14.7,31,3,3,38,Yes,2,2,Desktop,Silver,Jawa Tengah,0
+CUST-0085,58,Female,10800000,19,17.1,37,10,18,165,No,9,5,Desktop,Silver,Jawa Tengah,1
+CUST-0086,35,Male,9400000,3,7.9,8,0,1,95,No,1,1,Mobile,Basic,Bali,0
+CUST-0087,20,Female,19200000,19,14.9,29,9,15,129,Yes,0,7,Mobile,Gold,Kalimantan,1
+CUST-0088,20,Male,14500000,15,12.2,17,5,11,73,Yes,12,5,Desktop,Basic,Kalimantan,1
+CUST-0089,24,Female,8600000,24,19.0,70,9,4,86,Yes,10,2,Desktop,Basic,Sulawesi,1
+CUST-0090,53,Female,13500000,11,18.2,26,11,16,24,No,6,8,Mobile,Basic,Jawa Tengah,1
+CUST-0091,39,Female,7600000,5,4.7,6,6,3,130,No,11,8,Mobile,Basic,Jawa Tengah,1
+CUST-0092,57,Male,14800000,2,9.9,6,6,7,114,No,12,7,Mobile,Basic,Bali,0
+CUST-0093,30,Female,14000000,19,21.7,38,12,9,98,No,6,2,Desktop,Silver,Jawa Tengah,1
+CUST-0094,41,Male,14600000,17,18.9,26,1,5,70,Yes,8,2,Desktop,Basic,Jawa Timur,1
+CUST-0095,40,Male,10200000,13,11.8,21,6,2,96,Yes,5,1,Desktop,Silver,Jawa Tengah,0
+CUST-0096,26,Female,10600000,1,20.1,1,1,6,39,No,11,8,Mobile,Silver,Jawa Timur,1
+CUST-0097,21,Male,10300000,26,14.3,21,1,15,153,No,10,8,Mobile,Silver,Sumatra,1
+CUST-0098,44,Male,13800000,3,12.2,6,1,16,140,No,8,8,Mobile,Gold,Jabodetabek,1
+CUST-0099,41,Female,15300000,12,17.7,17,3,3,149,No,5,2,Mobile,Basic,Jawa Tengah,0
+CUST-0100,48,Male,16600000,3,16.2,8,0,9,52,Yes,3,0,Mobile,Basic,Sulawesi,0
+CUST-0101,52,Female,8300000,25,14.8,48,5,1,168,Yes,1,5,Mobile,Basic,Bali,0
+CUST-0102,49,Female,9600000,26,12.1,23,11,13,21,Yes,2,8,Mobile,Basic,Kalimantan,1
+CUST-0103,37,Female,12800000,14,4.9,35,5,14,11,No,5,6,Mobile,Gold,Jabodetabek,1
+CUST-0104,28,Male,7000000,20,15.4,38,0,4,18,Yes,10,5,Mobile,Gold,Jabodetabek,1
+CUST-0105,46,Female,9700000,25,3.1,29,8,11,102,Yes,4,3,Tablet,Basic,Jawa Tengah,1
+CUST-0106,34,Female,14500000,7,21.9,12,11,15,52,Yes,1,7,Mobile,Silver,Jawa Barat,1
+CUST-0107,38,Female,14600000,18,12.6,28,2,5,93,No,1,3,Desktop,Basic,Bali,1
+CUST-0108,53,Male,13000000,3,2.8,7,7,15,135,Yes,6,1,Mobile,Basic,Jawa Barat,0
+CUST-0109,51,Female,6800000,27,17.5,36,12,4,111,No,0,1,Mobile,Basic,Jawa Tengah,1
+CUST-0110,51,Female,17400000,9,5.5,21,4,4,161,Yes,8,1,Mobile,Basic,Jawa Tengah,1
+CUST-0111,57,Female,17300000,19,2.3,10,1,1,165,No,4,3,Desktop,Basic,Jabodetabek,0
+CUST-0112,37,Female,8200000,26,15.5,51,7,2,177,Yes,7,6,Mobile,Basic,Jawa Tengah,1
+CUST-0113,38,Female,22000000,5,17.1,10,8,3,82,Yes,1,4,Mobile,Basic,Jabodetabek,0
+CUST-0114,33,Male,16600000,30,13.3,55,3,5,128,No,7,7,Desktop,Basic,Jawa Barat,1
+CUST-0115,50,Female,21500000,7,13.5,4,0,9,127,No,10,7,Mobile,Basic,Jawa Barat,0
+CUST-0116,43,Female,5200000,2,13.2,2,2,17,74,Yes,8,7,Desktop,Basic,Jawa Barat,1
+CUST-0117,24,Female,9700000,11,12.9,16,12,4,51,No,6,8,Mobile,Basic,Kalimantan,1
+CUST-0118,50,Male,9100000,20,8.0,35,9,9,152,Yes,8,8,Mobile,Basic,Bali,0
+CUST-0119,41,Female,14000000,14,13.5,8,8,15,68,No,12,3,Desktop,Silver,Jawa Tengah,0
+CUST-0120,42,Male,16800000,8,2.1,7,3,0,232,Yes,2,6,Desktop,Basic,Bali,0
+CUST-0121,21,Male,11600000,18,8.2,51,7,16,97,Yes,2,7,Desktop,Basic,Kalimantan,1
+CUST-0122,34,Female,7600000,8,7.2,13,3,9,74,No,11,7,Mobile,Basic,Sumatra,0
+CUST-0123,54,Female,18800000,13,18.3,15,4,1,74,No,1,5,Desktop,Silver,Bali,1
+CUST-0124,53,Female,6900000,20,16.7,25,3,1,172,No,3,3,Mobile,Basic,Bali,1
+CUST-0125,26,Male,21400000,30,4.7,75,7,6,74,Yes,10,0,Desktop,Basic,Jawa Timur,0
+CUST-0126,29,Female,18400000,6,20.6,4,4,15,48,No,4,0,Mobile,Basic,Jawa Barat,0
+CUST-0127,39,Female,10700000,21,12.6,41,2,16,120,Yes,12,1,Mobile,Silver,Sumatra,1
+CUST-0128,36,Male,7400000,28,14.6,65,6,16,84,Yes,10,1,Mobile,Basic,Kalimantan,1
+CUST-0129,18,Female,9800000,15,17.0,28,4,18,147,Yes,10,5,Desktop,Basic,Jawa Barat,1
+CUST-0130,37,Male,13400000,10,9.0,12,3,4,123,Yes,11,5,Mobile,Basic,Bali,0
+CUST-0131,60,Male,15600000,22,17.0,66,12,2,135,Yes,11,5,Mobile,Basic,Jabodetabek,1
+CUST-0132,52,Male,7300000,28,12.2,28,10,6,150,No,8,7,Desktop,Basic,Sulawesi,1
+CUST-0133,21,Female,13900000,10,16.3,17,4,0,310,Yes,1,0,Mobile,Silver,Jabodetabek,0
+CUST-0134,20,Female,10100000,25,4.3,65,5,12,115,No,6,6,Mobile,Gold,Jawa Tengah,1
+CUST-0135,40,Male,7400000,18,9.6,17,11,7,1,No,4,7,Desktop,Basic,Sulawesi,1
+CUST-0136,35,Male,20200000,24,17.2,14,12,13,158,No,0,3,Mobile,Basic,Jabodetabek,1
+CUST-0137,21,Male,15100000,13,10.5,19,12,1,36,No,4,3,Desktop,Silver,Kalimantan,0
+CUST-0138,33,Female,18200000,22,12.2,37,4,8,16,No,9,2,Mobile,Basic,Bali,1
+CUST-0139,40,Female,16000000,11,15.8,18,2,9,97,Yes,8,7,Mobile,Basic,Jawa Tengah,1
+CUST-0140,44,Male,9900000,9,5.7,24,1,14,95,Yes,11,3,Mobile,Basic,Jabodetabek,0
+CUST-0141,30,Male,11000000,28,20.1,52,0,6,49,No,1,7,Desktop,Silver,Jawa Timur,1
+CUST-0142,36,Female,10900000,21,8.9,26,5,16,128,No,12,7,Desktop,Basic,Jawa Timur,1
+CUST-0143,44,Male,12200000,8,16.7,4,4,17,150,No,6,4,Mobile,Basic,Sulawesi,0
+CUST-0144,39,Female,15600000,16,21.3,39,7,5,91,Yes,11,8,Mobile,Gold,Jabodetabek,1
+CUST-0145,22,Male,15600000,14,4.3,21,1,4,3,Yes,7,5,Mobile,Silver,Bali,1
+CUST-0146,44,Male,4400000,24,7.1,30,0,16,179,No,12,2,Mobile,Basic,Jawa Tengah,1
+CUST-0147,57,Female,16700000,9,17.8,6,5,12,118,No,11,3,Mobile,Silver,Jawa Barat,0
+CUST-0148,23,Female,9800000,18,11.3,49,0,5,22,No,6,5,Mobile,Gold,Jawa Barat,0
+CUST-0149,20,Male,7800000,28,15.7,74,4,1,20,No,4,8,Mobile,Basic,Kalimantan,1
+CUST-0150,43,Male,8800000,19,6.4,33,10,17,85,Yes,11,2,Desktop,Silver,Jawa Barat,1
+CUST-0151,40,Male,6300000,8,18.7,14,9,12,84,Yes,4,7,Mobile,Basic,Sulawesi,1
+CUST-0152,23,Female,16300000,23,3.0,28,2,12,163,Yes,6,5,Mobile,Basic,Sumatra,1
+CUST-0153,35,Male,6800000,6,10.3,16,1,0,142,Yes,1,5,Desktop,Basic,Sulawesi,0
+CUST-0154,33,Male,14200000,6,4.3,12,4,15,38,Yes,6,4,Mobile,Basic,Jawa Barat,1
+CUST-0155,33,Female,12700000,7,10.9,7,4,0,362,Yes,9,6,Desktop,Basic,Kalimantan,0
+CUST-0156,56,Male,8800000,20,20.9,22,7,10,46,No,5,4,Desktop,Silver,Jawa Timur,1
+CUST-0157,35,Female,9600000,30,13.1,90,8,5,175,No,0,7,Tablet,Basic,Sumatra,1
+CUST-0158,44,Female,6900000,10,6.5,26,2,13,97,Yes,9,7,Mobile,Basic,Sulawesi,1
+CUST-0159,41,Male,6500000,8,15.0,15,2,1,145,No,10,6,Tablet,Basic,Sulawesi,1
+CUST-0160,51,Male,10600000,13,11.0,38,2,11,7,No,4,6,Desktop,Basic,Jawa Tengah,1
+CUST-0161,39,Female,16000000,17,11.4,38,1,14,179,No,1,4,Mobile,Silver,Jabodetabek,1
+CUST-0162,28,Male,11500000,18,4.8,44,6,14,60,No,10,2,Mobile,Silver,Sulawesi,1
+CUST-0163,57,Male,10700000,14,9.5,20,3,8,17,No,12,8,Mobile,Basic,Bali,1
+CUST-0164,58,Female,12700000,20,9.5,17,5,11,118,No,10,4,Desktop,Silver,Jawa Tengah,1
+CUST-0165,33,Female,6600000,12,15.7,22,6,13,153,Yes,6,6,Mobile,Silver,Jawa Tengah,1
+CUST-0166,38,Female,13100000,28,8.9,15,7,4,50,No,8,8,Desktop,Basic,Bali,1
+CUST-0167,46,Female,7300000,19,2.1,57,3,9,9,Yes,8,4,Mobile,Basic,Bali,1
+CUST-0168,52,Female,11900000,25,2.4,68,8,6,109,Yes,10,3,Mobile,Gold,Bali,1
+CUST-0169,23,Female,17900000,4,17.4,5,3,18,177,Yes,11,6,Mobile,Basic,Jawa Timur,1
+CUST-0170,52,Female,12700000,6,8.1,12,4,18,69,No,8,1,Mobile,Silver,Sulawesi,0
+CUST-0171,35,Male,14400000,5,6.6,13,5,7,174,Yes,2,4,Mobile,Basic,Jawa Barat,0
+CUST-0172,50,Female,14300000,29,9.1,76,5,18,1,No,11,1,Desktop,Basic,Kalimantan,1
+CUST-0173,52,Female,7900000,14,18.4,38,4,10,73,Yes,9,2,Mobile,Basic,Kalimantan,1
+CUST-0174,58,Female,4300000,30,19.1,71,7,0,365,Yes,11,2,Desktop,Basic,Sumatra,1
+CUST-0175,41,Female,6000000,22,20.0,21,0,12,161,Yes,11,3,Mobile,Basic,Jawa Barat,1
+CUST-0176,32,Female,4000000,23,8.5,18,6,4,123,Yes,6,1,Desktop,Basic,Kalimantan,1
+CUST-0177,37,Male,9800000,27,16.9,30,10,4,18,No,0,2,Mobile,Silver,Jawa Tengah,1
+CUST-0178,31,Male,18800000,5,16.9,11,11,12,90,No,5,2,Mobile,Silver,Jawa Timur,0
+CUST-0179,56,Female,15900000,23,2.0,65,10,9,53,No,8,3,Desktop,Basic,Jabodetabek,1
+CUST-0180,42,Male,8200000,21,13.7,43,0,11,82,Yes,9,6,Mobile,Silver,Bali,0
+CUST-0181,22,Male,12600000,1,6.9,1,0,12,130,Yes,11,8,Desktop,Basic,Sulawesi,1
+CUST-0182,35,Male,8900000,17,20.4,17,8,10,101,No,12,1,Mobile,Basic,Jawa Timur,1
+CUST-0183,23,Female,6600000,20,14.0,29,10,5,31,Yes,2,0,Mobile,Gold,Sumatra,1
+CUST-0184,35,Male,15800000,1,8.4,2,2,16,17,Yes,9,1,Mobile,Basic,Jabodetabek,1
+CUST-0185,54,Male,9600000,9,17.4,22,10,3,59,No,0,0,Desktop,Basic,Jabodetabek,1
+CUST-0186,20,Female,8000000,8,10.0,14,4,2,147,Yes,8,0,Mobile,Silver,Jabodetabek,0
+CUST-0187,22,Female,17900000,25,18.8,53,1,17,117,Yes,3,4,Mobile,Basic,Jawa Timur,1
+CUST-0188,30,Male,7100000,30,9.9,44,8,11,163,No,0,5,Mobile,Silver,Sumatra,1
+CUST-0189,51,Male,10300000,2,21.4,2,2,8,24,Yes,3,8,Mobile,Gold,Bali,1
+CUST-0190,26,Female,5900000,19,2.8,51,2,7,75,Yes,5,6,Desktop,Silver,Kalimantan,1
+CUST-0191,32,Male,20400000,5,17.5,11,1,4,28,Yes,7,5,Mobile,Basic,Jawa Timur,0
+CUST-0192,23,Male,16500000,10,18.4,27,9,1,56,No,5,2,Mobile,Basic,Kalimantan,1
+CUST-0193,21,Female,8400000,6,2.1,15,7,17,141,Yes,7,1,Desktop,Basic,Jabodetabek,1
+CUST-0194,30,Female,9700000,21,20.7,15,9,18,67,No,1,0,Tablet,Basic,Bali,1
+CUST-0195,23,Female,6700000,15,2.5,43,6,12,128,Yes,10,6,Mobile,Basic,Jawa Tengah,1
+CUST-0196,57,Male,13500000,16,9.9,43,7,1,23,Yes,2,6,Mobile,Gold,Jawa Timur,1
+CUST-0197,52,Male,23000000,26,16.1,74,8,15,89,No,8,5,Mobile,Basic,Kalimantan,1
+CUST-0198,35,Male,16500000,16,12.4,45,3,5,26,Yes,3,4,Mobile,Silver,Jabodetabek,1
+CUST-0199,32,Female,9500000,27,21.8,35,2,7,152,Yes,11,5,Desktop,Basic,Kalimantan,1
+CUST-0200,30,Female,11900000,6,11.6,5,0,7,155,Yes,8,7,Mobile,Gold,Jawa Timur,0
+CUST-0201,39,Male,19500000,28,19.3,21,0,4,151,No,2,1,Desktop,Gold,Jawa Barat,1
+CUST-0202,24,Female,8800000,5,21.5,13,6,15,167,Yes,11,8,Desktop,Gold,Kalimantan,1
+CUST-0203,55,Male,9800000,24,15.6,20,2,0,362,No,9,6,Desktop,Silver,Jabodetabek,1
+CUST-0204,57,Male,13400000,4,20.7,4,4,2,61,Yes,5,2,Mobile,Gold,Kalimantan,1
+CUST-0205,34,Male,8200000,3,8.7,2,2,0,132,Yes,11,6,Tablet,Gold,Bali,1
+CUST-0206,48,Male,7200000,3,17.9,1,1,0,201,Yes,1,1,Mobile,Gold,Jawa Tengah,0
+CUST-0207,53,Male,9300000,20,19.8,55,0,13,168,Yes,6,2,Mobile,Basic,Jawa Timur,0
+CUST-0208,52,Female,13700000,10,6.4,6,6,18,141,No,2,0,Mobile,Basic,Sumatra,0
+CUST-0209,58,Female,7700000,1,5.7,3,3,2,122,No,4,6,Mobile,Gold,Sumatra,1
+CUST-0210,42,Female,7500000,2,6.9,4,4,7,69,No,2,1,Mobile,Basic,Sulawesi,0
+CUST-0211,55,Male,12100000,27,9.4,79,6,17,176,No,7,3,Mobile,Basic,Jabodetabek,0
+CUST-0212,57,Male,6600000,25,10.7,33,3,6,33,Yes,1,6,Mobile,Silver,Jawa Tengah,1
+CUST-0213,34,Female,19200000,30,18.1,26,6,17,102,No,4,8,Mobile,Gold,Sulawesi,1
+CUST-0214,55,Male,19700000,19,17.5,27,8,11,106,Yes,10,7,Mobile,Basic,Jawa Tengah,1
+CUST-0215,27,Female,5100000,29,19.5,44,0,15,69,No,0,5,Desktop,Basic,Sumatra,1
+CUST-0216,32,Male,8800000,24,10.6,64,5,8,107,No,1,3,Mobile,Gold,Sulawesi,0
+CUST-0217,51,Female,16800000,17,17.7,12,4,16,104,Yes,8,0,Mobile,Gold,Jawa Timur,1
+CUST-0218,41,Male,8500000,27,11.0,63,10,3,175,Yes,5,7,Mobile,Basic,Bali,1
+CUST-0219,40,Female,7200000,29,6.8,25,4,0,218,Yes,9,3,Desktop,Silver,Jawa Timur,1
+CUST-0220,18,Female,19200000,21,5.1,61,0,7,65,No,4,4,Mobile,Basic,Kalimantan,1
+CUST-0221,31,Female,8800000,17,18.4,33,9,3,2,No,10,5,Mobile,Silver,Sumatra,1
+CUST-0222,35,Female,17800000,9,15.0,24,4,6,39,No,3,0,Desktop,Silver,Sulawesi,0
+CUST-0223,26,Male,13600000,10,6.8,18,6,12,10,No,9,3,Mobile,Silver,Bali,1
+CUST-0224,28,Male,8700000,16,4.1,24,11,17,47,No,5,1,Mobile,Basic,Sumatra,1
+CUST-0225,39,Female,8400000,10,11.0,8,7,1,163,No,9,1,Mobile,Basic,Jawa Barat,1
+CUST-0226,21,Male,6900000,7,8.5,21,7,4,81,No,2,1,Mobile,Silver,Jawa Tengah,0
+CUST-0227,21,Male,10700000,7,17.1,8,8,5,126,No,12,1,Mobile,Basic,Sulawesi,0
+CUST-0228,20,Male,15000000,1,19.8,3,3,0,293,Yes,11,3,Mobile,Gold,Sumatra,1
+CUST-0229,42,Female,7300000,27,2.4,50,7,16,153,No,6,2,Mobile,Gold,Kalimantan,0
+CUST-0230,43,Male,8000000,24,21.7,25,11,0,270,No,1,5,Desktop,Silver,Sulawesi,0
+CUST-0231,34,Male,12700000,2,15.1,6,0,1,177,Yes,7,6,Mobile,Basic,Jawa Tengah,1
+CUST-0232,44,Male,13800000,9,14.3,26,2,13,27,No,9,1,Mobile,Silver,Bali,1
+CUST-0233,30,Female,17100000,7,8.8,16,4,5,11,No,3,7,Mobile,Basic,Jawa Barat,1
+CUST-0234,27,Male,15900000,3,16.3,2,2,7,117,No,4,4,Mobile,Basic,Jawa Tengah,0
+CUST-0235,36,Female,16400000,11,10.2,8,1,1,3,No,10,2,Mobile,Gold,Sumatra,0
+CUST-0236,29,Male,10000000,15,7.1,31,11,15,108,No,12,2,Mobile,Silver,Jabodetabek,0
+CUST-0237,28,Male,10200000,19,11.4,45,10,14,47,No,12,5,Mobile,Gold,Jawa Tengah,1
+CUST-0238,46,Male,5600000,21,7.9,55,10,16,148,No,3,5,Mobile,Silver,Jawa Barat,1
+CUST-0239,33,Female,9400000,22,14.6,20,8,1,3,No,2,8,Desktop,Gold,Jawa Tengah,1
+CUST-0240,35,Male,11400000,18,14.7,34,3,2,118,Yes,9,7,Mobile,Basic,Kalimantan,1
+CUST-0241,49,Male,6400000,14,2.2,42,0,2,155,No,10,4,Desktop,Basic,Bali,1
+CUST-0242,32,Female,9200000,25,14.2,72,11,11,116,Yes,12,3,Mobile,Basic,Sumatra,1
+CUST-0243,41,Male,5200000,6,11.6,16,1,8,157,Yes,1,6,Mobile,Silver,Jawa Timur,0
+CUST-0244,58,Male,15800000,15,10.9,44,8,4,128,Yes,11,0,Mobile,Basic,Bali,0
+CUST-0245,29,Male,15000000,5,3.6,12,9,10,130,No,6,3,Mobile,Gold,Sumatra,0
+CUST-0246,50,Female,17300000,18,19.1,54,11,17,162,Yes,3,4,Desktop,Gold,Jawa Tengah,0
+CUST-0247,59,Male,11400000,23,14.6,56,1,11,144,No,9,6,Desktop,Gold,Sumatra,1
+CUST-0248,24,Male,9800000,2,15.2,2,2,5,74,No,2,0,Desktop,Basic,Jabodetabek,0
+CUST-0249,46,Male,13000000,22,16.7,66,3,17,100,Yes,12,4,Desktop,Basic,Sulawesi,0
+CUST-0250,38,Male,4200000,9,5.7,18,3,11,151,No,9,3,Desktop,Gold,Sumatra,1
+CUST-0251,22,Male,21300000,24,12.0,36,0,13,72,No,2,2,Mobile,Basic,Kalimantan,1
+CUST-0252,38,Male,15800000,21,14.1,52,4,15,147,No,1,5,Mobile,Gold,Jawa Barat,1
+CUST-0253,28,Female,11900000,13,3.4,20,3,10,85,Yes,3,8,Mobile,Basic,Jabodetabek,1
+CUST-0254,59,Male,21100000,22,19.7,35,12,3,99,Yes,11,4,Mobile,Basic,Kalimantan,1
+CUST-0255,50,Female,11100000,10,19.9,11,5,16,22,No,2,8,Mobile,Silver,Jawa Timur,0
+CUST-0256,45,Male,7800000,27,15.9,68,10,2,176,Yes,7,5,Mobile,Basic,Jawa Tengah,1
+CUST-0257,53,Male,12400000,8,20.2,17,6,14,162,Yes,5,0,Mobile,Basic,Jabodetabek,0
+CUST-0258,55,Male,14400000,3,8.8,9,1,9,176,Yes,1,4,Desktop,Basic,Sulawesi,0
+CUST-0259,19,Female,7100000,8,4.3,16,12,17,76,No,2,4,Desktop,Gold,Kalimantan,0
+CUST-0260,27,Male,5100000,19,13.7,43,8,2,79,Yes,11,5,Mobile,Gold,Jawa Tengah,1
+CUST-0261,32,Female,7600000,6,15.3,4,4,17,119,No,1,4,Desktop,Basic,Jawa Timur,1
+CUST-0262,26,Male,6300000,20,2.9,22,5,15,116,Yes,10,4,Desktop,Basic,Kalimantan,0
+CUST-0263,45,Male,3700000,8,17.6,24,6,8,93,Yes,11,5,Desktop,Basic,Kalimantan,1
+CUST-0264,59,Male,17300000,28,18.4,82,3,8,161,Yes,1,0,Desktop,Silver,Sulawesi,0
+CUST-0265,31,Male,12000000,18,19.8,43,7,4,94,Yes,12,4,Mobile,Basic,Jawa Barat,1
+CUST-0266,57,Male,15500000,5,10.6,4,4,18,169,No,2,7,Tablet,Basic,Bali,1
+CUST-0267,34,Female,8100000,22,5.7,61,5,12,121,No,0,0,Tablet,Basic,Sumatra,1
+CUST-0268,29,Female,13600000,12,13.5,34,1,16,65,Yes,3,8,Mobile,Silver,Kalimantan,1
+CUST-0269,48,Male,11400000,5,10.5,5,1,16,165,Yes,2,2,Mobile,Silver,Jawa Barat,0
+CUST-0270,25,Female,14000000,16,5.8,18,10,13,6,Yes,2,2,Mobile,Basic,Jawa Tengah,1
+CUST-0271,34,Male,11600000,13,13.8,7,7,9,22,Yes,9,7,Desktop,Basic,Sulawesi,0
+CUST-0272,29,Female,7300000,22,8.5,40,9,18,18,Yes,6,2,Mobile,Basic,Sulawesi,1
+CUST-0273,56,Male,7400000,29,14.1,18,12,17,129,No,1,7,Desktop,Gold,Jabodetabek,1
+CUST-0274,51,Female,9700000,2,15.8,4,3,15,98,Yes,12,1,Mobile,Basic,Jawa Timur,0
+CUST-0275,23,Female,12700000,18,9.9,21,0,0,267,No,8,0,Mobile,Basic,Kalimantan,0
+CUST-0276,55,Female,8400000,18,10.2,32,9,8,175,Yes,3,6,Mobile,Basic,Jawa Tengah,1
+CUST-0277,53,Female,8300000,10,13.3,29,11,12,36,No,10,1,Desktop,Basic,Jawa Tengah,1
+CUST-0278,53,Male,7200000,21,1.6,15,2,15,154,Yes,1,4,Mobile,Basic,Jabodetabek,1
+CUST-0279,43,Female,14600000,20,2.7,59,2,15,113,Yes,10,8,Mobile,Basic,Jawa Timur,1
+CUST-0280,59,Male,22000000,3,21.9,7,5,12,104,No,8,0,Desktop,Basic,Jawa Barat,0
+CUST-0281,53,Female,9400000,27,7.2,37,7,12,148,Yes,2,6,Mobile,Basic,Sumatra,1
+CUST-0282,34,Female,14300000,13,13.0,21,12,10,118,No,9,0,Mobile,Basic,Sulawesi,1
+CUST-0283,32,Male,16400000,14,21.1,40,8,0,299,No,3,4,Mobile,Silver,Kalimantan,1
+CUST-0284,40,Male,18700000,9,5.2,27,10,6,128,No,3,3,Desktop,Basic,Jawa Timur,0
+CUST-0285,57,Female,7100000,4,4.0,3,3,15,158,Yes,8,0,Desktop,Basic,Kalimantan,0
+CUST-0286,35,Female,7500000,25,20.3,47,6,7,148,Yes,8,6,Mobile,Basic,Kalimantan,1
+CUST-0287,29,Female,22000000,23,12.1,31,11,0,123,No,6,1,Mobile,Silver,Sumatra,1
+CUST-0288,57,Female,9600000,16,10.2,34,11,11,94,No,4,7,Mobile,Basic,Jawa Timur,1
+CUST-0289,35,Male,12100000,28,9.3,32,12,4,122,No,2,6,Mobile,Gold,Kalimantan,1
+CUST-0290,54,Male,10000000,23,4.8,24,4,15,162,Yes,11,5,Mobile,Basic,Sumatra,1
+CUST-0291,44,Male,9400000,22,21.2,23,9,18,167,No,2,4,Mobile,Silver,Bali,1
+CUST-0292,57,Female,10800000,5,19.3,12,12,10,108,No,9,6,Desktop,Basic,Jawa Tengah,1
+CUST-0293,38,Female,13600000,23,7.0,52,6,8,114,No,5,8,Tablet,Basic,Jawa Tengah,1
+CUST-0294,34,Male,7800000,13,3.6,10,7,17,14,Yes,6,8,Desktop,Basic,Sumatra,1
+CUST-0295,23,Female,8900000,8,16.6,18,10,4,34,No,2,0,Mobile,Basic,Kalimantan,0
+CUST-0296,35,Female,6900000,23,12.6,48,9,14,162,No,9,6,Mobile,Silver,Sumatra,0
+CUST-0297,48,Male,16500000,15,7.8,33,4,4,78,Yes,8,2,Mobile,Basic,Jabodetabek,0
+CUST-0298,37,Male,15600000,26,7.5,42,12,0,260,Yes,6,8,Mobile,Basic,Sulawesi,0
+CUST-0299,32,Female,6000000,21,6.4,58,12,8,73,No,8,4,Mobile,Gold,Jawa Tengah,1
+CUST-0300,46,Female,14400000,16,5.3,9,2,1,137,Yes,1,4,Mobile,Silver,Jabodetabek,1
+CUST-0301,27,Male,11200000,11,10.1,30,12,15,96,No,12,0,Mobile,Silver,Jawa Tengah,1
+CUST-0302,48,Male,7600000,27,6.6,61,0,3,64,Yes,7,3,Desktop,Basic,Bali,1
+CUST-0303,24,Male,11000000,22,21.2,31,2,1,141,No,4,7,Mobile,Basic,Jabodetabek,1
+CUST-0304,58,Female,9100000,6,17.8,6,6,7,3,No,9,7,Desktop,Basic,Jawa Barat,1
+CUST-0305,49,Male,14200000,11,20.6,29,10,1,16,Yes,2,8,Desktop,Basic,Jawa Timur,1
+CUST-0306,40,Female,15000000,1,15.6,2,2,4,65,No,7,7,Mobile,Basic,Bali,1
+CUST-0307,29,Female,9100000,15,7.1,45,8,5,18,No,7,4,Desktop,Basic,Bali,1
+CUST-0308,29,Male,13100000,12,17.4,13,5,2,169,No,6,3,Mobile,Basic,Jawa Tengah,0
+CUST-0309,38,Female,13400000,4,3.5,12,1,1,34,Yes,0,3,Mobile,Basic,Jabodetabek,0
+CUST-0310,51,Female,5300000,8,13.9,6,0,6,168,No,1,7,Desktop,Basic,Sulawesi,0
+CUST-0311,21,Female,11700000,24,2.9,31,1,6,133,Yes,11,3,Mobile,Basic,Jawa Timur,0
+CUST-0312,53,Female,15300000,25,14.6,57,10,14,180,No,1,2,Desktop,Basic,Kalimantan,0
+CUST-0313,52,Female,20000000,29,8.0,55,5,13,163,Yes,11,5,Mobile,Basic,Jawa Timur,1
+CUST-0314,41,Female,10600000,13,1.5,8,4,0,252,Yes,4,0,Mobile,Basic,Kalimantan,1
+CUST-0315,35,Male,6200000,15,8.8,15,4,11,150,Yes,4,4,Mobile,Basic,Jawa Timur,0
+CUST-0316,29,Female,16900000,23,15.9,63,1,9,10,No,9,6,Mobile,Basic,Kalimantan,1
+CUST-0317,45,Female,19900000,4,19.3,5,5,0,282,No,6,0,Mobile,Basic,Jawa Tengah,0
+CUST-0318,43,Female,15400000,19,11.8,23,6,9,101,Yes,5,1,Mobile,Silver,Sulawesi,1
+CUST-0319,43,Female,15800000,5,17.1,9,8,6,125,Yes,9,3,Mobile,Gold,Jawa Timur,1
+CUST-0320,54,Male,6500000,14,10.2,29,3,10,89,No,0,4,Mobile,Basic,Bali,1
+CUST-0321,46,Male,19700000,8,5.6,15,2,2,29,No,3,2,Desktop,Silver,Jabodetabek,0
+CUST-0322,48,Male,9200000,24,12.5,25,8,16,67,No,9,2,Desktop,Silver,Sulawesi,1
+CUST-0323,60,Male,8300000,2,7.3,6,6,8,14,No,0,1,Mobile,Basic,Kalimantan,0
+CUST-0324,59,Female,8000000,13,11.9,12,5,15,153,No,2,3,Mobile,Basic,Jabodetabek,1
+CUST-0325,51,Female,9200000,13,16.8,7,5,11,91,No,3,8,Mobile,Basic,Sumatra,1
+CUST-0326,19,Female,8000000,11,19.9,26,2,2,98,No,10,3,Mobile,Basic,Sulawesi,0
+CUST-0327,56,Female,10600000,5,5.7,4,4,17,176,No,2,4,Desktop,Gold,Jawa Tengah,0
+CUST-0328,59,Male,9000000,18,12.4,16,2,10,38,No,12,5,Desktop,Basic,Sulawesi,1
+CUST-0329,58,Female,7100000,7,3.7,8,0,8,156,No,3,3,Mobile,Basic,Jawa Barat,0
+CUST-0330,56,Female,14600000,12,5.3,18,7,15,36,Yes,3,0,Mobile,Gold,Sumatra,0
+CUST-0331,32,Male,15500000,3,5.1,8,8,15,177,Yes,7,3,Mobile,Silver,Sulawesi,0
+CUST-0332,54,Male,11600000,15,10.9,9,3,16,138,Yes,11,0,Mobile,Basic,Jabodetabek,1
+CUST-0333,46,Female,18400000,25,18.5,71,2,13,76,No,0,8,Desktop,Basic,Bali,1
+CUST-0334,55,Male,9900000,11,10.7,10,7,18,52,No,1,4,Mobile,Silver,Jawa Tengah,1
+CUST-0335,25,Male,6500000,15,14.5,12,8,12,131,No,2,6,Mobile,Basic,Jawa Tengah,1
+CUST-0336,27,Male,18000000,6,17.3,4,4,9,80,No,7,4,Mobile,Basic,Jawa Tengah,0
+CUST-0337,18,Female,4200000,16,19.0,42,12,0,275,No,3,3,Mobile,Basic,Sulawesi,1
+CUST-0338,53,Female,13100000,18,18.3,22,0,5,38,Yes,5,0,Mobile,Basic,Sumatra,1
+CUST-0339,23,Male,6500000,6,4.8,12,9,18,144,Yes,7,5,Tablet,Basic,Sumatra,0
+CUST-0340,45,Male,8700000,5,4.0,15,4,10,135,Yes,3,3,Mobile,Basic,Jawa Barat,1
+CUST-0341,56,Female,10400000,28,8.0,81,9,11,34,No,7,8,Desktop,Basic,Jawa Tengah,1
+CUST-0342,30,Male,6600000,15,14.3,14,11,6,158,No,6,0,Mobile,Basic,Jawa Timur,1
+CUST-0343,30,Female,8300000,3,7.8,9,8,10,2,Yes,5,5,Mobile,Basic,Jabodetabek,0
+CUST-0344,48,Female,16300000,21,4.3,19,10,14,138,No,7,6,Desktop,Basic,Sumatra,1
+CUST-0345,38,Male,7800000,22,8.3,61,5,2,39,Yes,0,5,Tablet,Silver,Jawa Tengah,1
+CUST-0346,37,Female,14600000,9,10.0,19,3,11,116,No,4,3,Mobile,Basic,Kalimantan,0
+CUST-0347,30,Male,10600000,1,17.9,3,2,6,88,No,11,8,Mobile,Basic,Jawa Barat,1
+CUST-0348,26,Male,14900000,15,9.4,40,1,0,199,No,10,1,Mobile,Gold,Jawa Barat,0
+CUST-0349,60,Female,4600000,25,7.9,38,5,6,50,Yes,8,5,Desktop,Silver,Sumatra,1
+CUST-0350,57,Male,7800000,12,12.8,14,2,9,147,Yes,1,4,Mobile,Basic,Bali,1
+CUST-0351,19,Female,19000000,2,3.7,1,1,13,101,Yes,9,7,Mobile,Basic,Jawa Timur,0
+CUST-0352,47,Male,6200000,26,20.4,72,1,14,80,No,11,7,Mobile,Gold,Jawa Tengah,1
+CUST-0353,57,Female,19300000,13,5.3,27,12,10,117,No,1,7,Mobile,Basic,Jawa Tengah,1
+CUST-0354,50,Male,10100000,23,17.8,31,8,2,78,No,6,6,Mobile,Basic,Jawa Tengah,0
+CUST-0355,42,Male,9300000,27,15.7,68,12,13,146,No,8,3,Mobile,Silver,Bali,1
+CUST-0356,24,Female,7400000,13,2.9,12,10,12,84,No,10,0,Mobile,Silver,Jabodetabek,1
+CUST-0357,60,Male,10700000,10,9.5,23,7,6,53,No,5,4,Mobile,Gold,Sumatra,1
+CUST-0358,40,Male,12500000,20,21.7,35,2,9,16,Yes,8,0,Mobile,Basic,Kalimantan,1
+CUST-0359,36,Male,8100000,23,13.6,51,5,12,104,Yes,8,3,Desktop,Basic,Jawa Timur,1
+CUST-0360,44,Male,8700000,28,15.2,31,0,2,166,Yes,11,7,Desktop,Gold,Jawa Tengah,1
+CUST-0361,59,Female,17800000,29,17.7,68,9,5,117,No,8,7,Mobile,Basic,Sulawesi,1
+CUST-0362,33,Female,10200000,18,13.3,11,0,18,124,No,1,7,Tablet,Basic,Sumatra,1
+CUST-0363,23,Male,8200000,21,16.7,52,1,17,149,Yes,0,5,Mobile,Basic,Bali,0
+CUST-0364,44,Female,21200000,26,7.5,34,0,9,145,Yes,10,7,Mobile,Basic,Sumatra,1
+CUST-0365,57,Male,8700000,3,4.1,2,2,8,65,Yes,4,4,Desktop,Basic,Jawa Barat,0
+CUST-0366,60,Female,9600000,6,6.9,10,7,5,136,No,5,1,Tablet,Silver,Jawa Tengah,0
+CUST-0367,44,Female,8100000,15,16.4,17,3,18,89,Yes,4,1,Mobile,Basic,Bali,0
+CUST-0368,52,Male,9800000,23,9.5,27,2,16,112,Yes,12,7,Mobile,Basic,Jabodetabek,1
+CUST-0369,52,Female,21000000,14,14.0,24,5,8,69,No,4,6,Mobile,Silver,Jawa Timur,1
+CUST-0370,39,Male,9000000,1,15.3,1,0,13,26,No,10,7,Mobile,Silver,Sumatra,1
+CUST-0371,19,Male,5500000,20,15.0,23,9,3,31,Yes,9,2,Mobile,Silver,Jawa Tengah,1
+CUST-0372,47,Male,13400000,30,21.9,69,11,10,66,Yes,1,4,Desktop,Basic,Kalimantan,0
+CUST-0373,34,Female,7400000,3,11.6,4,4,12,46,No,1,2,Mobile,Basic,Jawa Barat,1
+CUST-0374,22,Male,12300000,9,17.4,4,4,4,168,No,0,6,Mobile,Silver,Sulawesi,0
+CUST-0375,50,Female,11000000,13,18.8,10,8,7,1,Yes,11,7,Mobile,Basic,Kalimantan,1
+CUST-0376,59,Male,9600000,28,21.2,24,7,9,166,Yes,8,0,Tablet,Silver,Sumatra,1
+CUST-0377,24,Female,11100000,29,14.5,38,2,1,50,Yes,9,3,Mobile,Basic,Sumatra,0
+CUST-0378,19,Male,9300000,11,17.6,6,6,3,55,No,10,8,Mobile,Silver,Jawa Tengah,1
+CUST-0379,32,Male,5000000,5,11.5,2,2,1,63,No,2,0,Mobile,Basic,Sumatra,0
+CUST-0380,55,Male,16700000,4,3.8,11,11,7,17,No,6,5,Desktop,Gold,Sulawesi,1
+CUST-0381,54,Male,9100000,26,5.9,18,9,5,86,Yes,4,2,Desktop,Basic,Kalimantan,0
+CUST-0382,20,Male,6300000,28,14.5,62,12,5,5,No,1,0,Mobile,Gold,Sumatra,1
+CUST-0383,48,Male,7800000,21,7.1,38,6,7,45,No,0,2,Desktop,Silver,Jawa Barat,1
+CUST-0384,18,Male,7600000,17,21.5,47,5,17,130,Yes,12,3,Mobile,Basic,Jawa Tengah,1
+CUST-0385,48,Female,7400000,22,20.4,14,10,11,73,Yes,4,5,Mobile,Gold,Bali,1
+CUST-0386,29,Male,16000000,16,12.1,12,3,14,152,No,6,3,Desktop,Gold,Jawa Timur,1
+CUST-0387,38,Male,6300000,24,10.0,24,6,7,19,No,7,0,Desktop,Basic,Bali,1
+CUST-0388,30,Female,22000000,7,8.4,4,4,18,16,Yes,1,7,Mobile,Basic,Kalimantan,1
+CUST-0389,36,Male,16100000,21,21.0,20,9,17,59,Yes,8,7,Desktop,Basic,Bali,1
+CUST-0390,33,Male,9100000,19,6.1,46,2,18,2,Yes,0,0,Tablet,Silver,Jabodetabek,1
+CUST-0391,43,Female,16600000,23,18.3,39,7,7,22,No,0,6,Tablet,Basic,Sumatra,1
+CUST-0392,60,Female,7200000,15,19.1,44,0,14,119,No,11,6,Mobile,Gold,Bali,1
+CUST-0393,18,Male,9800000,23,8.3,13,4,13,70,No,9,8,Mobile,Basic,Jawa Barat,0
+CUST-0394,50,Female,18500000,4,9.4,9,9,1,94,Yes,10,8,Desktop,Basic,Jawa Timur,1
+CUST-0395,39,Male,11900000,21,11.3,58,9,6,58,Yes,4,8,Desktop,Basic,Jawa Barat,1
+CUST-0396,25,Female,14600000,22,18.4,29,7,11,173,No,12,1,Mobile,Gold,Jawa Barat,1
+CUST-0397,29,Female,21000000,3,3.7,5,1,4,128,Yes,3,8,Tablet,Basic,Sulawesi,1
+CUST-0398,40,Female,10600000,21,1.9,22,1,0,343,No,8,5,Mobile,Basic,Kalimantan,0
+CUST-0399,60,Female,10800000,19,4.2,28,2,8,59,No,4,0,Mobile,Basic,Jawa Tengah,0
+CUST-0400,29,Male,17200000,23,20.0,61,2,5,61,Yes,5,2,Mobile,Basic,Jawa Timur,1
+CUST-0401,20,Female,22100000,5,9.1,10,2,17,78,Yes,0,6,Tablet,Silver,Bali,0
+CUST-0402,52,Female,13500000,10,11.2,14,12,18,171,Yes,9,7,Mobile,Basic,Bali,0
+CUST-0403,26,Male,8900000,13,14.2,20,7,11,24,Yes,9,3,Mobile,Basic,Sumatra,1
+CUST-0404,60,Male,22000000,13,5.5,26,9,16,15,No,5,6,Mobile,Gold,Kalimantan,1
+CUST-0405,18,Female,9300000,10,21.5,22,1,6,114,No,6,7,Mobile,Silver,Sulawesi,0
+CUST-0406,56,Male,7000000,10,11.2,21,5,2,152,No,1,0,Mobile,Gold,Sulawesi,0
+CUST-0407,47,Male,7700000,27,9.3,75,0,9,150,Yes,8,7,Mobile,Silver,Jawa Tengah,1
+CUST-0408,48,Male,13600000,29,7.4,36,7,7,8,Yes,4,7,Tablet,Basic,Kalimantan,1
+CUST-0409,54,Female,18000000,21,15.6,54,1,11,132,No,0,4,Mobile,Basic,Kalimantan,1
+CUST-0410,21,Female,9500000,21,20.2,32,0,9,75,No,1,8,Mobile,Silver,Jawa Barat,1
+CUST-0411,28,Female,18100000,27,18.8,51,4,11,25,No,5,2,Mobile,Basic,Kalimantan,1
+CUST-0412,28,Male,7900000,17,6.0,20,12,17,158,No,8,8,Desktop,Silver,Jawa Barat,1
+CUST-0413,22,Male,16800000,30,1.9,59,4,11,36,No,9,8,Desktop,Basic,Sumatra,1
+CUST-0414,27,Male,8900000,7,4.2,5,5,3,20,Yes,7,6,Mobile,Basic,Jabodetabek,1
+CUST-0415,34,Male,5700000,22,1.7,17,12,3,155,Yes,3,2,Desktop,Basic,Jawa Tengah,0
+CUST-0416,40,Female,7200000,17,17.5,47,3,16,146,Yes,9,0,Mobile,Silver,Sumatra,1
+CUST-0417,52,Male,21900000,4,20.4,10,10,15,94,No,2,7,Desktop,Basic,Kalimantan,1
+CUST-0418,44,Male,15600000,11,4.0,8,8,4,127,No,11,4,Mobile,Basic,Kalimantan,0
+CUST-0419,42,Female,10700000,24,7.9,65,7,7,142,Yes,6,3,Desktop,Gold,Bali,1
+CUST-0420,49,Male,10000000,17,15.0,13,1,4,102,Yes,9,1,Desktop,Gold,Jawa Tengah,1
+CUST-0421,30,Female,7700000,28,21.8,29,3,13,128,Yes,11,4,Desktop,Silver,Sulawesi,1
+CUST-0422,49,Female,7000000,15,3.7,23,7,15,60,No,2,0,Mobile,Basic,Jawa Barat,1
+CUST-0423,19,Male,9800000,22,8.2,30,9,3,20,No,8,7,Desktop,Basic,Bali,1
+CUST-0424,52,Male,20800000,2,21.8,1,1,14,81,No,7,7,Mobile,Basic,Sumatra,0
+CUST-0425,28,Female,10400000,10,16.2,20,12,3,146,No,10,8,Desktop,Basic,Bali,1
+CUST-0426,34,Female,12600000,13,14.1,28,12,9,83,Yes,9,0,Mobile,Basic,Jabodetabek,1
+CUST-0427,58,Female,9800000,14,8.6,29,6,11,15,No,3,3,Mobile,Silver,Jawa Barat,1
+CUST-0428,52,Female,5000000,22,19.2,47,8,13,69,Yes,7,0,Tablet,Basic,Sulawesi,1
+CUST-0429,24,Female,6300000,22,5.7,42,8,10,43,No,5,6,Mobile,Silver,Jawa Barat,1
+CUST-0430,21,Female,23800000,13,18.0,11,11,18,25,No,4,1,Mobile,Basic,Sulawesi,1
+CUST-0431,22,Female,11400000,10,10.4,22,5,6,107,Yes,9,8,Mobile,Silver,Jawa Tengah,1
+CUST-0432,29,Female,7800000,27,16.7,72,4,17,158,No,6,0,Mobile,Basic,Jawa Tengah,1
+CUST-0433,37,Female,10100000,28,18.5,22,10,6,106,Yes,4,2,Mobile,Silver,Sulawesi,1
+CUST-0434,37,Female,11100000,14,10.2,9,3,5,70,Yes,4,4,Desktop,Basic,Jabodetabek,0
+CUST-0435,49,Male,5500000,29,3.2,52,1,13,94,No,1,6,Tablet,Silver,Jawa Tengah,1
+CUST-0436,25,Female,11300000,3,6.4,2,2,10,85,No,11,6,Desktop,Silver,Sulawesi,1
+CUST-0437,24,Male,7900000,9,10.5,12,9,1,126,No,11,1,Mobile,Basic,Jawa Timur,0
+CUST-0438,41,Female,14700000,27,7.8,17,11,1,177,No,10,3,Mobile,Basic,Kalimantan,0
+CUST-0439,25,Male,17700000,13,1.7,31,4,9,24,No,12,3,Mobile,Gold,Jawa Tengah,1
+CUST-0440,59,Female,16100000,9,19.3,19,7,13,86,No,1,2,Desktop,Basic,Kalimantan,1
+CUST-0441,53,Female,10700000,1,17.1,3,3,5,162,Yes,10,2,Mobile,Basic,Sumatra,1
+CUST-0442,51,Male,17400000,22,9.9,31,7,15,35,Yes,10,5,Desktop,Basic,Sulawesi,1
+CUST-0443,43,Female,20500000,29,13.2,16,0,17,166,No,3,1,Tablet,Basic,Jawa Tengah,1
+CUST-0444,27,Male,21000000,6,20.9,6,0,16,112,No,7,7,Mobile,Silver,Jawa Timur,0
+CUST-0445,35,Female,15300000,13,4.2,19,9,6,73,No,3,6,Mobile,Silver,Jabodetabek,1
+CUST-0446,33,Female,12500000,21,10.9,10,7,4,83,No,6,3,Desktop,Silver,Sumatra,1
+CUST-0447,53,Male,5400000,30,6.3,60,9,1,2,Yes,9,6,Mobile,Basic,Kalimantan,1
+CUST-0448,29,Female,7300000,16,20.6,37,2,2,82,No,6,2,Mobile,Basic,Jawa Tengah,1
+CUST-0449,35,Female,19700000,10,20.0,13,9,8,133,Yes,2,5,Desktop,Basic,Jawa Tengah,0
+CUST-0450,46,Male,7600000,2,6.2,1,1,8,42,No,6,1,Tablet,Gold,Jabodetabek,0
+CUST-0451,53,Female,10800000,4,18.8,4,1,11,24,Yes,4,2,Desktop,Silver,Sumatra,1
+CUST-0452,18,Male,10200000,3,6.5,8,8,3,85,Yes,10,1,Mobile,Silver,Jawa Barat,0
+CUST-0453,27,Male,6000000,27,16.0,74,7,8,153,No,5,0,Desktop,Gold,Kalimantan,1
+CUST-0454,54,Male,7800000,2,17.9,3,3,1,19,No,9,6,Mobile,Basic,Jawa Timur,0
+CUST-0455,43,Male,4500000,7,4.8,15,4,4,31,Yes,12,6,Desktop,Gold,Jawa Tengah,1
+CUST-0456,30,Female,10600000,13,11.3,33,1,13,95,No,6,6,Mobile,Basic,Bali,1
+CUST-0457,59,Male,19900000,17,14.4,41,1,9,120,Yes,12,7,Mobile,Gold,Sumatra,1
+CUST-0458,21,Male,19400000,17,3.7,35,6,3,119,No,9,4,Mobile,Silver,Jabodetabek,1
+CUST-0459,60,Female,7400000,6,18.8,4,1,13,77,Yes,11,7,Desktop,Basic,Sumatra,0
+CUST-0460,31,Male,5900000,20,6.8,53,1,13,137,Yes,6,1,Mobile,Silver,Bali,1
+CUST-0461,60,Female,8900000,27,21.5,59,11,12,78,Yes,2,0,Mobile,Silver,Jawa Timur,1
+CUST-0462,59,Male,10500000,21,19.1,44,3,2,78,No,2,7,Mobile,Basic,Jawa Tengah,1
+CUST-0463,46,Female,10900000,28,10.7,45,3,9,146,No,6,0,Mobile,Basic,Sulawesi,1
+CUST-0464,56,Female,5000000,13,11.5,37,3,1,136,Yes,9,5,Mobile,Basic,Sulawesi,0
+CUST-0465,25,Female,13100000,21,8.6,54,6,0,161,Yes,3,7,Mobile,Basic,Jawa Timur,0
+CUST-0466,60,Female,6800000,10,16.3,17,6,11,121,No,2,3,Mobile,Silver,Bali,1
+CUST-0467,30,Male,12900000,4,17.8,9,4,7,54,No,0,5,Desktop,Basic,Jawa Tengah,1
+CUST-0468,22,Female,10400000,20,6.1,45,3,15,67,No,12,5,Desktop,Silver,Sumatra,1
+CUST-0469,50,Male,14500000,30,20.9,73,12,3,28,No,9,1,Desktop,Basic,Jawa Barat,1
+CUST-0470,41,Male,14900000,23,10.6,43,7,3,40,No,5,2,Mobile,Basic,Sulawesi,1
+CUST-0471,18,Male,17100000,16,8.5,40,2,2,69,Yes,12,6,Mobile,Silver,Jawa Tengah,1
+CUST-0472,26,Female,10200000,14,19.9,40,12,11,8,Yes,12,0,Desktop,Basic,Jawa Barat,1
+CUST-0473,38,Female,22400000,6,10.4,15,12,1,170,No,2,0,Tablet,Gold,Sumatra,0
+CUST-0474,37,Female,19200000,1,18.5,3,3,4,180,Yes,10,3,Desktop,Silver,Bali,0
+CUST-0475,59,Female,15800000,29,7.7,18,8,10,100,No,11,2,Mobile,Basic,Jawa Timur,1
+CUST-0476,58,Male,4600000,29,17.8,47,3,9,109,No,1,0,Desktop,Basic,Kalimantan,1
+CUST-0477,59,Male,10600000,19,16.6,38,5,7,149,No,10,8,Desktop,Basic,Sumatra,1
+CUST-0478,26,Female,11600000,8,3.7,20,9,6,93,No,2,6,Desktop,Basic,Jabodetabek,1
+CUST-0479,26,Female,7900000,3,9.1,9,6,18,144,No,6,4,Mobile,Silver,Bali,0
+CUST-0480,44,Male,7000000,5,11.4,9,2,16,136,Yes,3,7,Mobile,Silver,Kalimantan,0
+CUST-0481,25,Female,6500000,12,13.2,7,7,4,31,Yes,5,4,Mobile,Basic,Jawa Tengah,1
+CUST-0482,37,Female,7900000,27,16.7,13,1,17,90,Yes,0,6,Mobile,Basic,Bali,1
+CUST-0483,42,Female,17100000,27,13.9,30,8,14,116,No,2,5,Mobile,Silver,Sulawesi,1
+CUST-0484,20,Female,15100000,21,3.3,20,11,0,266,No,12,4,Mobile,Basic,Jawa Barat,1
+CUST-0485,57,Male,21000000,17,5.4,38,8,0,150,No,8,2,Tablet,Basic,Jawa Timur,0
+CUST-0486,46,Male,16500000,20,8.1,47,0,15,6,Yes,2,6,Mobile,Basic,Sulawesi,1
+CUST-0487,25,Male,11900000,10,4.5,13,12,2,40,Yes,6,2,Mobile,Gold,Jawa Tengah,1
+CUST-0488,38,Male,10200000,11,6.8,31,1,1,52,Yes,9,3,Mobile,Silver,Sulawesi,0
+CUST-0489,35,Male,9000000,18,9.8,39,0,13,163,Yes,0,4,Mobile,Silver,Jawa Barat,0
+CUST-0490,37,Female,10600000,28,14.5,40,12,4,96,No,2,3,Mobile,Basic,Bali,1
+CUST-0491,47,Female,13600000,6,1.5,18,4,8,175,Yes,5,3,Mobile,Basic,Jabodetabek,1
+CUST-0492,23,Female,14400000,27,4.4,48,6,6,157,No,12,5,Desktop,Gold,Sumatra,0
+CUST-0493,46,Female,8200000,11,8.5,19,9,10,5,No,2,0,Mobile,Basic,Jabodetabek,0
+CUST-0494,49,Female,11900000,26,19.5,22,8,0,348,No,10,7,Desktop,Basic,Sulawesi,0
+CUST-0495,40,Female,7400000,25,18.1,13,1,14,95,No,7,0,Mobile,Basic,Sumatra,1
+CUST-0496,57,Female,16500000,8,6.3,19,5,1,72,No,11,3,Mobile,Gold,Sulawesi,1
+CUST-0497,35,Female,7300000,7,15.0,21,10,18,45,Yes,2,1,Mobile,Gold,Jawa Timur,1
+CUST-0498,19,Female,14100000,29,10.8,68,10,1,83,Yes,6,4,Mobile,Basic,Bali,1
+CUST-0499,20,Male,5300000,30,10.1,72,5,0,220,Yes,1,0,Tablet,Basic,Sulawesi,1
+CUST-0500,39,Female,5600000,21,3.5,40,6,0,271,No,5,4,Mobile,Basic,Kalimantan,0
+CUST-0501,39,Male,20400000,25,13.8,68,12,3,161,Yes,1,1,Tablet,Gold,Sulawesi,1
+CUST-0502,26,Male,19500000,15,2.6,34,1,3,174,Yes,0,4,Desktop,Basic,Sulawesi,1
+CUST-0503,56,Male,10700000,15,17.8,13,5,0,236,No,9,3,Mobile,Basic,Jawa Barat,0
+CUST-0504,26,Female,9500000,16,16.4,36,2,7,36,No,0,2,Mobile,Basic,Kalimantan,1
+CUST-0505,52,Male,7000000,10,13.9,14,5,0,252,No,10,2,Mobile,Basic,Jabodetabek,0
+CUST-0506,30,Male,9300000,22,11.3,55,7,10,149,No,5,4,Mobile,Basic,Bali,0
+CUST-0507,20,Female,7900000,1,14.6,3,3,14,160,Yes,7,5,Desktop,Basic,Sulawesi,1
+CUST-0508,22,Female,4800000,4,4.4,9,3,18,93,Yes,0,3,Mobile,Basic,Sumatra,1
+CUST-0509,39,Male,7400000,1,5.1,2,1,0,332,No,6,1,Mobile,Basic,Bali,0
+CUST-0510,51,Female,18300000,3,3.9,3,3,6,50,No,11,5,Mobile,Basic,Jawa Timur,0
+CUST-0511,57,Male,17600000,10,17.7,15,3,1,162,No,2,8,Tablet,Gold,Jawa Timur,0
+CUST-0512,57,Male,7300000,13,16.9,38,5,15,133,No,5,5,Mobile,Basic,Bali,0
+CUST-0513,55,Female,13400000,26,13.5,17,3,7,52,No,3,6,Mobile,Basic,Sulawesi,1
+CUST-0514,53,Male,6800000,3,7.5,9,5,7,150,Yes,8,5,Mobile,Basic,Sulawesi,0
+CUST-0515,49,Female,8500000,1,5.2,1,1,2,92,No,4,8,Mobile,Silver,Sumatra,1
+CUST-0516,20,Male,9200000,22,8.2,30,11,8,49,No,2,8,Desktop,Basic,Sumatra,1
+CUST-0517,40,Female,20500000,27,13.4,14,7,16,39,No,3,3,Desktop,Basic,Jawa Timur,1
+CUST-0518,47,Female,16200000,11,18.8,18,12,13,54,Yes,8,0,Mobile,Basic,Jawa Tengah,1
+CUST-0519,18,Female,16600000,27,8.8,41,6,13,176,No,12,8,Mobile,Silver,Jabodetabek,1
+CUST-0520,39,Female,22300000,7,20.9,5,5,12,49,No,5,7,Mobile,Basic,Jawa Tengah,1
+CUST-0521,53,Male,4900000,23,13.9,12,2,6,18,No,6,4,Mobile,Basic,Jawa Barat,1
+CUST-0522,38,Female,9900000,4,4.1,8,7,2,100,No,3,2,Desktop,Basic,Bali,1
+CUST-0523,54,Female,12600000,17,16.2,37,4,6,2,No,7,1,Desktop,Silver,Jawa Timur,0
+CUST-0524,47,Female,12400000,24,3.4,53,7,11,180,No,12,4,Mobile,Silver,Jawa Tengah,1
+CUST-0525,29,Female,10800000,30,15.0,87,1,12,179,No,3,2,Mobile,Silver,Sumatra,1
+CUST-0526,31,Female,10200000,25,12.8,59,1,3,130,No,5,6,Mobile,Basic,Jabodetabek,1
+CUST-0527,22,Female,9800000,24,9.7,24,6,1,3,Yes,11,2,Mobile,Silver,Bali,1
+CUST-0528,46,Male,10900000,9,18.8,9,0,3,46,Yes,8,6,Mobile,Silver,Jabodetabek,1
+CUST-0529,27,Female,9500000,7,16.1,20,3,14,179,Yes,10,8,Mobile,Silver,Jawa Barat,1
+CUST-0530,18,Male,15800000,25,5.6,43,5,7,52,Yes,6,0,Tablet,Basic,Jawa Timur,1
+CUST-0531,22,Male,21100000,4,17.8,12,2,5,12,Yes,1,5,Mobile,Silver,Jawa Timur,1
+CUST-0532,32,Male,6400000,11,5.1,17,10,10,4,Yes,7,3,Mobile,Silver,Kalimantan,1
+CUST-0533,31,Female,8800000,20,11.7,16,11,17,146,Yes,1,5,Tablet,Silver,Jawa Tengah,0
+CUST-0534,38,Female,5700000,1,14.0,3,3,12,131,No,3,8,Mobile,Gold,Jawa Timur,1
+CUST-0535,25,Female,8100000,14,17.0,12,0,4,96,No,3,2,Mobile,Silver,Jawa Timur,0
+CUST-0536,39,Male,8600000,21,17.6,12,8,13,166,No,12,0,Mobile,Silver,Kalimantan,1
+CUST-0537,52,Male,19100000,22,21.8,62,10,7,156,No,8,5,Mobile,Silver,Jawa Barat,1
+CUST-0538,58,Male,20200000,5,3.4,11,8,6,61,No,6,7,Mobile,Silver,Jawa Timur,1
+CUST-0539,56,Male,8900000,19,10.7,49,3,8,124,Yes,5,6,Mobile,Basic,Sulawesi,0
+CUST-0540,48,Male,15600000,14,19.0,26,9,17,40,No,2,4,Mobile,Basic,Sumatra,1
+CUST-0541,56,Female,5800000,5,16.2,5,2,6,2,Yes,8,5,Mobile,Gold,Sulawesi,1
+CUST-0542,59,Male,10100000,2,21.8,1,1,18,42,Yes,6,4,Desktop,Silver,Kalimantan,1
+CUST-0543,49,Female,14300000,21,9.4,37,11,7,63,No,5,0,Desktop,Silver,Sumatra,1
+CUST-0544,33,Male,4200000,25,3.4,61,6,18,21,No,3,6,Mobile,Basic,Sumatra,1
+CUST-0545,52,Female,12600000,24,9.9,68,11,2,28,No,12,5,Desktop,Basic,Jawa Timur,1
+CUST-0546,28,Female,3400000,3,17.4,7,7,13,168,Yes,6,2,Mobile,Basic,Jawa Tengah,1
+CUST-0547,29,Male,10700000,27,5.9,38,0,5,50,Yes,6,7,Mobile,Silver,Jawa Tengah,1
+CUST-0548,22,Female,4800000,8,11.3,7,0,1,69,No,0,0,Mobile,Basic,Jabodetabek,0
+CUST-0549,51,Female,20000000,16,17.0,46,6,10,95,No,5,5,Desktop,Gold,Sulawesi,1
+CUST-0550,39,Male,3600000,28,15.8,31,0,3,136,Yes,11,3,Mobile,Silver,Bali,1
+CUST-0551,60,Male,3600000,21,21.1,62,5,0,282,Yes,0,5,Desktop,Basic,Bali,1
+CUST-0552,45,Female,22800000,28,15.8,26,11,12,76,No,11,2,Desktop,Gold,Jabodetabek,1
+CUST-0553,23,Female,17100000,18,21.7,38,2,14,30,No,8,3,Mobile,Basic,Jawa Barat,1
+CUST-0554,38,Female,15700000,8,16.2,19,10,3,171,Yes,8,7,Mobile,Silver,Jawa Timur,1
+CUST-0555,56,Male,13500000,13,20.2,30,10,17,112,No,3,4,Mobile,Basic,Jawa Barat,1
+CUST-0556,25,Female,6700000,11,21.1,23,11,0,199,Yes,8,3,Desktop,Gold,Kalimantan,1
+CUST-0557,26,Male,6400000,1,12.5,2,2,4,76,No,7,7,Mobile,Basic,Jabodetabek,0
+CUST-0558,25,Female,23900000,23,13.3,51,3,15,75,No,6,0,Tablet,Basic,Jawa Timur,0
+CUST-0559,32,Male,19600000,25,5.2,74,11,12,77,No,10,2,Tablet,Basic,Kalimantan,1
+CUST-0560,43,Female,5800000,24,7.3,56,3,17,101,Yes,5,0,Desktop,Silver,Bali,1
+CUST-0561,54,Male,10600000,16,7.5,17,3,6,51,No,0,5,Desktop,Basic,Jawa Tengah,0
+CUST-0562,28,Male,6300000,16,5.2,11,1,16,167,Yes,6,2,Mobile,Basic,Jabodetabek,1
+CUST-0563,43,Female,8900000,20,21.1,51,11,12,178,No,10,1,Desktop,Gold,Sulawesi,1
+CUST-0564,25,Male,6000000,16,14.6,40,3,0,270,No,9,7,Mobile,Silver,Jawa Tengah,1
+CUST-0565,59,Female,8800000,5,3.5,3,3,17,48,Yes,11,0,Mobile,Silver,Bali,1
+CUST-0566,59,Male,15400000,7,21.3,6,2,5,2,No,12,5,Mobile,Basic,Jawa Timur,1
+CUST-0567,23,Female,17500000,2,3.2,1,1,9,94,No,2,6,Tablet,Silver,Jawa Timur,0
+CUST-0568,36,Female,6900000,16,15.7,41,5,17,131,Yes,1,0,Mobile,Basic,Sumatra,1
+CUST-0569,31,Male,12800000,7,13.6,11,2,13,20,No,4,6,Mobile,Basic,Bali,1
+CUST-0570,27,Male,5800000,24,7.0,52,11,6,96,No,10,8,Mobile,Basic,Jawa Tengah,1
+CUST-0571,45,Female,4700000,20,6.6,27,1,17,29,No,6,1,Mobile,Basic,Kalimantan,0
+CUST-0572,35,Male,6300000,8,9.3,7,7,3,45,No,4,7,Mobile,Basic,Sumatra,0
+CUST-0573,56,Male,18800000,6,8.0,15,2,11,174,No,8,8,Mobile,Silver,Bali,0
+CUST-0574,27,Male,7000000,19,16.6,12,11,11,64,No,6,7,Mobile,Gold,Bali,1
+CUST-0575,35,Female,11600000,23,19.6,63,3,9,163,No,4,6,Desktop,Silver,Jawa Barat,1
+CUST-0576,54,Male,6100000,10,12.9,20,12,0,362,Yes,8,2,Mobile,Basic,Jawa Barat,1
+CUST-0577,57,Male,19200000,24,1.6,39,11,17,89,Yes,11,8,Desktop,Basic,Bali,1
+CUST-0578,51,Male,7400000,12,18.7,22,5,1,109,No,2,5,Tablet,Basic,Jawa Timur,0
+CUST-0579,25,Female,8800000,10,6.9,5,5,18,101,Yes,4,8,Desktop,Basic,Bali,1
+CUST-0580,18,Female,9200000,12,3.7,17,11,5,103,Yes,1,6,Mobile,Basic,Jawa Tengah,0
+CUST-0581,49,Male,7100000,22,6.6,41,6,11,77,Yes,2,8,Desktop,Basic,Bali,1
+CUST-0582,45,Male,9500000,28,16.0,28,3,9,11,Yes,6,5,Desktop,Basic,Jawa Timur,1
+CUST-0583,60,Female,6600000,16,12.8,16,5,12,129,No,11,6,Mobile,Gold,Jabodetabek,1
+CUST-0584,33,Male,14000000,11,10.3,24,11,0,231,No,4,7,Mobile,Basic,Jawa Tengah,0
+CUST-0585,29,Male,8600000,4,19.2,5,5,13,51,No,12,1,Desktop,Basic,Jawa Tengah,1
+CUST-0586,27,Male,6600000,13,2.3,18,2,13,5,No,1,0,Mobile,Basic,Jawa Timur,1
+CUST-0587,45,Female,5600000,14,14.7,26,1,8,94,Yes,5,6,Mobile,Gold,Jawa Tengah,1
+CUST-0588,31,Female,10900000,30,13.9,70,2,8,126,Yes,4,1,Mobile,Basic,Jawa Tengah,1
+CUST-0589,41,Female,8100000,9,5.8,16,1,3,34,No,9,1,Mobile,Gold,Jawa Timur,1
+CUST-0590,52,Female,8800000,16,21.8,20,8,4,12,Yes,6,8,Desktop,Gold,Kalimantan,1
+CUST-0591,46,Male,19200000,3,11.4,9,8,0,162,No,11,2,Mobile,Gold,Jabodetabek,0
+CUST-0592,43,Female,14100000,28,12.0,23,2,14,131,Yes,12,6,Mobile,Basic,Jawa Tengah,1
+CUST-0593,54,Male,12600000,1,19.5,3,3,16,135,Yes,3,4,Desktop,Basic,Jawa Tengah,1
+CUST-0594,58,Male,20300000,9,20.5,12,12,1,165,No,3,8,Mobile,Silver,Kalimantan,1
+CUST-0595,53,Female,14800000,14,19.9,25,5,1,161,No,5,3,Desktop,Basic,Sumatra,0
+CUST-0596,55,Male,14800000,23,9.3,52,4,17,53,No,3,5,Mobile,Silver,Sulawesi,1
+CUST-0597,32,Female,9600000,29,11.3,77,2,14,48,No,2,3,Mobile,Gold,Jawa Tengah,1
+CUST-0598,29,Female,14200000,7,2.9,5,5,7,117,No,6,1,Desktop,Basic,Jabodetabek,0
+CUST-0599,42,Female,4500000,27,1.8,18,2,7,22,Yes,10,0,Desktop,Basic,Jawa Barat,0
+CUST-0600,23,Male,6900000,25,13.0,68,2,9,85,No,3,0,Mobile,Basic,Jawa Barat,1
+CUST-0601,20,Male,11900000,4,12.0,8,2,0,353,Yes,3,6,Mobile,Basic,Sumatra,0
+CUST-0602,25,Female,7300000,4,6.1,6,5,2,158,Yes,5,1,Desktop,Silver,Jawa Tengah,1
+CUST-0603,39,Male,14100000,5,19.8,12,4,9,90,No,4,7,Desktop,Gold,Jawa Barat,0
+CUST-0604,59,Male,9100000,13,10.7,36,1,3,148,Yes,11,4,Mobile,Basic,Jawa Tengah,1
+CUST-0605,42,Female,9000000,14,11.4,33,9,10,36,No,10,3,Mobile,Basic,Bali,1
+CUST-0606,55,Female,11700000,25,15.7,40,11,2,61,Yes,3,0,Mobile,Basic,Jawa Tengah,0
+CUST-0607,21,Female,9500000,28,19.3,31,4,14,37,No,8,6,Mobile,Silver,Jabodetabek,1
+CUST-0608,27,Female,15000000,23,21.3,34,0,3,170,No,7,2,Mobile,Basic,Jawa Barat,1
+CUST-0609,18,Female,7100000,6,11.1,7,7,16,179,No,7,6,Desktop,Basic,Jabodetabek,0
+CUST-0610,20,Male,11400000,1,9.6,2,2,14,142,No,4,8,Mobile,Basic,Jawa Tengah,1
+CUST-0611,23,Female,22100000,5,16.7,8,8,1,57,Yes,11,8,Mobile,Basic,Bali,1
+CUST-0612,42,Male,5500000,12,14.8,12,4,3,27,Yes,9,5,Mobile,Basic,Jawa Barat,1
+CUST-0613,56,Male,15500000,10,5.3,11,10,1,62,Yes,9,0,Mobile,Silver,Jabodetabek,1
+CUST-0614,40,Female,21100000,17,5.5,33,11,11,34,No,1,5,Mobile,Silver,Jawa Barat,1
+CUST-0615,27,Male,12600000,13,11.3,8,4,5,39,No,1,1,Tablet,Basic,Jawa Timur,0
+CUST-0616,28,Female,10600000,5,8.4,7,7,13,11,No,12,6,Mobile,Gold,Jawa Barat,0
+CUST-0617,54,Female,6300000,1,4.4,2,2,2,128,Yes,5,2,Tablet,Basic,Sumatra,0
+CUST-0618,47,Female,22700000,9,17.1,18,10,4,32,No,7,0,Mobile,Basic,Sulawesi,0
+CUST-0619,26,Female,9600000,28,14.3,54,5,2,175,Yes,7,4,Desktop,Gold,Jabodetabek,1
+CUST-0620,33,Male,7100000,4,7.5,4,4,12,19,Yes,7,1,Mobile,Basic,Bali,1
+CUST-0621,29,Male,19400000,30,9.6,70,3,12,85,Yes,5,7,Mobile,Silver,Jawa Barat,1
+CUST-0622,48,Male,13400000,11,13.1,24,12,12,16,No,5,6,Tablet,Basic,Jawa Timur,1
+CUST-0623,45,Female,8300000,6,3.2,5,4,12,21,Yes,11,7,Desktop,Basic,Sumatra,0
+CUST-0624,45,Female,21300000,10,4.9,16,6,15,122,No,12,2,Tablet,Basic,Sulawesi,0
+CUST-0625,53,Male,5900000,22,13.4,20,5,10,4,Yes,7,2,Mobile,Basic,Sulawesi,0
+CUST-0626,26,Female,13400000,19,3.5,22,11,6,108,No,12,2,Mobile,Basic,Jawa Timur,0
+CUST-0627,54,Male,9700000,12,1.8,34,4,16,32,No,10,7,Mobile,Basic,Sulawesi,1
+CUST-0628,29,Female,10400000,6,12.8,8,8,13,98,Yes,10,6,Mobile,Silver,Jawa Barat,0
+CUST-0629,24,Male,13600000,20,20.6,16,7,17,26,No,8,0,Desktop,Gold,Jawa Timur,1
+CUST-0630,30,Female,20700000,12,21.3,35,7,13,166,No,11,6,Mobile,Basic,Jawa Timur,1
+CUST-0631,35,Female,8900000,29,17.8,67,10,7,2,No,6,0,Mobile,Basic,Kalimantan,1
+CUST-0632,38,Female,7300000,19,21.9,24,8,12,50,No,6,0,Desktop,Basic,Jawa Tengah,0
+CUST-0633,42,Male,10100000,11,12.1,18,3,3,33,No,10,6,Desktop,Silver,Sumatra,1
+CUST-0634,23,Male,4700000,1,14.4,3,2,0,278,No,1,6,Mobile,Silver,Bali,0
+CUST-0635,40,Male,8100000,29,6.0,38,8,7,97,No,10,0,Mobile,Gold,Jabodetabek,1
+CUST-0636,47,Male,6400000,10,6.9,10,1,2,127,No,3,6,Mobile,Silver,Sulawesi,1
+CUST-0637,58,Male,7800000,14,9.2,27,10,14,42,Yes,0,2,Desktop,Silver,Jabodetabek,1
+CUST-0638,57,Male,7200000,24,6.7,19,3,0,257,Yes,8,2,Mobile,Basic,Jawa Timur,1
+CUST-0639,26,Male,6000000,23,20.8,28,4,15,52,No,5,8,Desktop,Basic,Bali,0
+CUST-0640,34,Male,7700000,28,19.7,49,6,3,150,No,9,4,Mobile,Basic,Bali,1
+CUST-0641,46,Female,12700000,9,18.2,23,1,12,110,Yes,5,5,Desktop,Silver,Bali,1
+CUST-0642,55,Female,8700000,27,19.5,80,5,12,8,Yes,12,5,Mobile,Basic,Jawa Timur,1
+CUST-0643,60,Female,9700000,25,7.9,13,5,0,303,Yes,7,5,Desktop,Basic,Sulawesi,1
+CUST-0644,53,Female,14700000,29,18.1,23,9,13,175,No,5,5,Mobile,Basic,Bali,1
+CUST-0645,35,Female,6600000,15,5.0,27,9,12,61,No,4,0,Mobile,Gold,Jabodetabek,0
+CUST-0646,43,Male,18800000,30,12.3,58,10,0,137,No,12,6,Desktop,Basic,Kalimantan,1
+CUST-0647,53,Female,11200000,2,9.6,6,6,15,165,No,1,5,Tablet,Basic,Jawa Timur,1
+CUST-0648,38,Female,8000000,3,5.4,6,6,0,359,No,0,4,Desktop,Basic,Jabodetabek,0
+CUST-0649,22,Female,9200000,20,17.7,34,4,5,36,No,1,2,Mobile,Basic,Sulawesi,1
+CUST-0650,33,Female,13700000,9,8.1,27,7,7,24,Yes,4,1,Mobile,Silver,Jawa Timur,0
+CUST-0651,31,Male,5900000,16,2.7,8,8,6,120,No,3,7,Mobile,Basic,Kalimantan,1
+CUST-0652,27,Male,19300000,8,20.3,16,7,16,52,No,3,1,Mobile,Basic,Sumatra,0
+CUST-0653,54,Male,7000000,29,3.7,28,3,0,348,No,4,0,Mobile,Basic,Kalimantan,1
+CUST-0654,45,Male,7100000,17,10.3,29,0,14,70,Yes,0,6,Desktop,Basic,Sumatra,1
+CUST-0655,29,Female,11700000,16,12.1,14,10,1,166,Yes,1,3,Mobile,Gold,Sumatra,1
+CUST-0656,57,Female,9900000,4,6.0,6,6,6,44,No,5,4,Desktop,Basic,Jabodetabek,1
+CUST-0657,50,Female,15100000,28,20.1,44,2,10,175,Yes,2,5,Desktop,Basic,Jabodetabek,1
+CUST-0658,34,Male,7300000,25,19.0,57,7,18,1,No,3,7,Mobile,Silver,Sumatra,1
+CUST-0659,51,Male,15400000,25,3.4,50,12,10,116,No,5,8,Mobile,Basic,Kalimantan,1
+CUST-0660,39,Female,6500000,22,12.1,51,0,4,106,No,10,2,Mobile,Basic,Sulawesi,1
+CUST-0661,23,Male,19600000,13,14.6,23,10,17,116,No,8,2,Mobile,Silver,Kalimantan,0
+CUST-0662,37,Male,5100000,17,15.9,47,1,13,117,No,12,5,Mobile,Gold,Bali,1
+CUST-0663,27,Female,14100000,17,21.3,47,8,5,78,No,1,4,Mobile,Basic,Sumatra,1
+CUST-0664,18,Female,9400000,27,1.5,45,2,11,73,No,8,8,Mobile,Basic,Sumatra,1
+CUST-0665,30,Female,12500000,3,7.5,1,1,11,64,No,10,6,Mobile,Gold,Jawa Barat,1
+CUST-0666,29,Female,14000000,11,18.0,9,9,6,65,Yes,8,3,Mobile,Basic,Bali,1
+CUST-0667,42,Female,6300000,17,10.6,28,8,11,120,Yes,7,6,Tablet,Basic,Jabodetabek,1
+CUST-0668,57,Female,16100000,19,12.0,17,9,17,145,No,0,6,Mobile,Silver,Bali,1
+CUST-0669,51,Female,17200000,3,2.6,2,2,3,75,No,11,5,Desktop,Basic,Jabodetabek,0
+CUST-0670,49,Male,8000000,22,14.6,20,4,9,2,No,9,3,Mobile,Basic,Jawa Barat,1
+CUST-0671,33,Male,6400000,1,18.6,2,2,1,32,Yes,7,2,Desktop,Silver,Sumatra,0
+CUST-0672,57,Male,10400000,21,1.9,19,11,7,44,No,11,8,Mobile,Basic,Sumatra,1
+CUST-0673,55,Female,9600000,9,9.5,26,12,3,119,Yes,6,2,Mobile,Basic,Sulawesi,1
+CUST-0674,60,Female,5200000,30,8.8,32,7,14,71,Yes,2,5,Mobile,Gold,Jawa Timur,1
+CUST-0675,51,Female,11500000,6,14.9,14,10,18,87,No,12,2,Mobile,Silver,Sumatra,0
+CUST-0676,48,Female,21300000,20,15.0,46,11,16,169,No,2,5,Mobile,Silver,Sulawesi,1
+CUST-0677,19,Male,8000000,22,3.7,54,7,10,60,No,12,3,Mobile,Gold,Sulawesi,1
+CUST-0678,57,Female,6500000,28,16.9,70,12,11,156,No,0,2,Mobile,Silver,Sulawesi,1
+CUST-0679,58,Male,7600000,16,10.5,26,3,6,42,Yes,8,3,Mobile,Basic,Jawa Barat,1
+CUST-0680,41,Female,12300000,28,3.0,37,10,16,128,Yes,3,7,Mobile,Basic,Jawa Tengah,1
+CUST-0681,46,Female,13200000,28,3.0,24,2,16,77,Yes,7,3,Mobile,Basic,Jabodetabek,1
+CUST-0682,34,Female,14500000,3,19.4,3,3,2,137,No,8,8,Mobile,Silver,Jawa Barat,1
+CUST-0683,34,Male,4900000,14,6.8,28,12,1,36,Yes,11,5,Desktop,Silver,Jabodetabek,0
+CUST-0684,57,Male,9400000,3,21.0,2,2,15,34,Yes,0,1,Mobile,Basic,Kalimantan,1
+CUST-0685,37,Male,4500000,2,2.0,2,2,12,175,No,0,8,Mobile,Basic,Sulawesi,0
+CUST-0686,26,Male,10500000,29,14.1,61,5,6,88,Yes,0,3,Mobile,Silver,Jawa Timur,1
+CUST-0687,52,Male,23200000,1,19.4,1,0,2,15,Yes,2,4,Mobile,Basic,Jawa Timur,1
+CUST-0688,60,Male,13700000,3,6.6,9,3,15,92,No,3,7,Desktop,Gold,Sumatra,0
+CUST-0689,33,Female,9000000,18,11.8,12,5,13,160,No,1,3,Desktop,Silver,Jawa Timur,1
+CUST-0690,27,Male,22100000,23,10.5,59,7,3,6,No,0,4,Mobile,Basic,Jawa Barat,1
+CUST-0691,57,Female,11300000,28,9.3,70,0,7,53,Yes,10,6,Mobile,Silver,Jabodetabek,1
+CUST-0692,56,Female,19600000,30,6.9,90,3,0,207,No,9,6,Desktop,Silver,Jabodetabek,0
+CUST-0693,53,Female,20800000,30,15.4,83,7,13,147,No,12,8,Mobile,Gold,Bali,1
+CUST-0694,18,Female,16300000,9,3.3,11,11,17,76,Yes,6,0,Mobile,Basic,Sumatra,0
+CUST-0695,56,Male,6700000,19,15.0,25,2,14,119,Yes,0,7,Mobile,Basic,Jawa Timur,1
+CUST-0696,57,Female,20800000,15,5.2,24,4,15,33,Yes,2,2,Desktop,Silver,Jawa Timur,1
+CUST-0697,20,Male,14100000,28,10.5,54,0,17,59,Yes,11,4,Tablet,Basic,Kalimantan,1
+CUST-0698,24,Male,11400000,4,12.0,5,3,10,147,Yes,10,6,Mobile,Basic,Sumatra,1
+CUST-0699,38,Female,9200000,14,19.9,30,7,9,160,Yes,5,0,Mobile,Basic,Jabodetabek,1
+CUST-0700,50,Female,20300000,13,18.5,8,8,4,98,No,10,1,Tablet,Gold,Jawa Timur,1
+CUST-0701,54,Female,11900000,4,18.9,10,10,1,156,No,8,8,Mobile,Basic,Sumatra,0
+CUST-0702,41,Male,10700000,24,21.4,56,3,14,105,Yes,5,8,Mobile,Gold,Bali,1
+CUST-0703,46,Female,8000000,27,18.4,29,8,7,105,No,10,2,Mobile,Silver,Kalimantan,1
+CUST-0704,27,Female,13300000,25,5.6,35,7,0,162,Yes,4,8,Desktop,Basic,Jawa Barat,1
+CUST-0705,20,Female,4600000,6,21.8,7,7,16,100,No,5,2,Mobile,Basic,Sumatra,0
+CUST-0706,55,Male,23500000,2,3.0,3,3,13,162,Yes,6,4,Desktop,Silver,Jawa Tengah,0
+CUST-0707,55,Male,7100000,1,13.7,2,2,14,98,Yes,2,8,Desktop,Basic,Jawa Barat,1
+CUST-0708,51,Female,8700000,13,8.0,17,2,1,54,Yes,4,5,Mobile,Basic,Jawa Barat,1
+CUST-0709,49,Female,8000000,6,7.4,11,9,3,60,No,2,1,Mobile,Silver,Jawa Tengah,0
+CUST-0710,52,Male,3900000,27,18.4,60,3,9,147,Yes,7,8,Mobile,Basic,Jawa Barat,1
+CUST-0711,25,Female,18600000,16,6.9,16,4,3,91,No,11,3,Desktop,Basic,Kalimantan,1
+CUST-0712,22,Female,18700000,2,10.4,6,6,16,82,Yes,8,0,Tablet,Silver,Jawa Timur,1
+CUST-0713,42,Male,13900000,9,11.1,19,2,15,73,Yes,10,1,Tablet,Gold,Jawa Timur,1
+CUST-0714,31,Male,5100000,23,6.9,35,10,18,61,No,7,8,Desktop,Basic,Sumatra,1
+CUST-0715,36,Female,11200000,21,9.5,32,8,15,76,Yes,1,4,Mobile,Basic,Jawa Timur,1
+CUST-0716,38,Male,9400000,13,15.9,36,12,15,154,Yes,3,0,Mobile,Basic,Sulawesi,1
+CUST-0717,38,Female,14000000,14,9.5,35,6,12,67,No,4,7,Desktop,Basic,Jabodetabek,1
+CUST-0718,28,Male,15900000,4,20.9,11,9,10,34,No,0,0,Desktop,Basic,Kalimantan,0
+CUST-0719,53,Male,13600000,17,5.8,42,3,5,138,Yes,11,3,Mobile,Basic,Kalimantan,0
+CUST-0720,18,Male,17400000,25,20.8,25,8,12,125,Yes,4,4,Mobile,Silver,Jawa Timur,1
+CUST-0721,25,Female,13600000,5,18.3,6,1,2,19,No,11,6,Mobile,Silver,Jawa Tengah,1
+CUST-0722,56,Female,16000000,14,12.0,8,4,8,118,Yes,4,7,Mobile,Basic,Jawa Timur,0
+CUST-0723,53,Female,11100000,30,15.9,79,3,12,5,No,11,6,Tablet,Silver,Jawa Barat,1
+CUST-0724,32,Female,9600000,19,3.7,28,5,4,162,No,1,8,Mobile,Gold,Bali,1
+CUST-0725,23,Male,10100000,27,11.2,42,0,15,65,Yes,11,5,Desktop,Basic,Sulawesi,1
+CUST-0726,53,Female,12000000,11,21.2,12,5,14,124,No,11,1,Desktop,Basic,Jawa Barat,1
+CUST-0727,18,Male,11600000,4,4.9,9,1,1,109,No,10,8,Mobile,Silver,Sulawesi,0
+CUST-0728,36,Female,11600000,20,19.7,46,10,5,37,Yes,10,3,Desktop,Gold,Kalimantan,1
+CUST-0729,34,Female,10800000,30,8.3,32,2,16,122,Yes,6,2,Mobile,Basic,Jabodetabek,1
+CUST-0730,52,Female,9200000,2,14.3,5,2,2,90,No,3,5,Mobile,Gold,Sumatra,1
+CUST-0731,45,Female,9600000,25,9.8,44,8,17,165,No,1,2,Mobile,Basic,Jawa Tengah,0
+CUST-0732,55,Female,9200000,25,19.0,47,12,15,54,Yes,12,3,Tablet,Basic,Jawa Tengah,1
+CUST-0733,48,Male,9100000,29,21.4,31,8,14,109,No,5,4,Mobile,Basic,Sulawesi,1
+CUST-0734,37,Female,11800000,29,13.9,41,2,8,37,No,8,7,Mobile,Silver,Jawa Barat,1
+CUST-0735,45,Female,7400000,28,9.0,73,12,11,109,Yes,8,3,Mobile,Basic,Jabodetabek,1
+CUST-0736,55,Female,9200000,30,9.1,47,8,0,275,Yes,10,4,Mobile,Basic,Sumatra,1
+CUST-0737,21,Male,17800000,30,11.2,73,7,5,122,No,10,8,Desktop,Basic,Jabodetabek,1
+CUST-0738,29,Male,6000000,27,18.8,20,7,1,81,Yes,8,4,Tablet,Basic,Jabodetabek,1
+CUST-0739,38,Male,19100000,19,16.3,32,8,0,360,No,6,0,Mobile,Silver,Jawa Tengah,1
+CUST-0740,35,Male,14200000,14,5.0,7,4,8,144,Yes,5,7,Mobile,Silver,Bali,1
+CUST-0741,23,Male,14900000,6,8.0,3,3,5,3,Yes,5,7,Mobile,Silver,Jawa Timur,0
+CUST-0742,30,Male,8900000,13,16.0,17,4,4,145,Yes,3,3,Mobile,Basic,Sumatra,1
+CUST-0743,46,Female,6200000,12,13.4,17,12,16,116,No,10,2,Mobile,Silver,Sulawesi,0
+CUST-0744,45,Female,13500000,22,17.8,24,5,16,142,No,12,4,Mobile,Silver,Sumatra,1
+CUST-0745,34,Male,19600000,17,15.0,19,7,4,120,No,5,6,Desktop,Gold,Kalimantan,0
+CUST-0746,18,Male,10300000,11,8.4,33,1,5,92,Yes,7,8,Mobile,Basic,Bali,0
+CUST-0747,45,Female,11000000,8,6.7,15,9,10,124,No,4,0,Tablet,Gold,Jawa Barat,0
+CUST-0748,43,Male,7200000,6,20.4,9,9,4,34,No,12,0,Tablet,Basic,Jawa Tengah,1
+CUST-0749,47,Female,7300000,1,15.0,1,1,9,79,Yes,3,3,Mobile,Silver,Jawa Tengah,0
+CUST-0750,48,Male,9300000,16,12.8,33,11,6,121,No,7,3,Desktop,Basic,Jawa Tengah,1
+CUST-0751,26,Female,15800000,29,7.3,68,9,12,137,Yes,7,0,Mobile,Silver,Jawa Timur,1
+CUST-0752,57,Female,19300000,21,6.2,41,3,1,55,Yes,1,5,Mobile,Basic,Jawa Tengah,1
+CUST-0753,42,Female,5000000,14,5.2,32,10,16,28,No,1,5,Desktop,Basic,Sulawesi,1
+CUST-0754,54,Female,14200000,1,11.5,3,3,13,14,Yes,4,1,Mobile,Silver,Bali,0
+CUST-0755,48,Female,17400000,12,3.8,11,6,17,99,No,1,2,Mobile,Gold,Sumatra,0
+CUST-0756,47,Female,5300000,10,2.3,20,7,11,13,No,10,5,Mobile,Basic,Sumatra,1
+CUST-0757,19,Female,7400000,12,10.0,20,5,9,163,Yes,1,5,Desktop,Basic,Sulawesi,1
+CUST-0758,27,Female,10400000,9,8.6,18,11,7,135,No,0,1,Mobile,Basic,Jawa Barat,0
+CUST-0759,23,Female,19800000,24,7.7,37,0,5,66,No,11,1,Desktop,Basic,Jawa Barat,0
+CUST-0760,57,Male,14300000,2,9.2,4,3,13,71,No,12,2,Mobile,Silver,Sulawesi,0
+CUST-0761,36,Female,3700000,7,1.9,16,10,4,71,Yes,9,5,Mobile,Basic,Kalimantan,0
+CUST-0762,56,Female,12600000,21,13.7,44,6,15,143,Yes,5,5,Mobile,Basic,Bali,1
+CUST-0763,49,Male,11800000,6,15.3,11,6,1,170,No,1,7,Mobile,Basic,Jawa Timur,1
+CUST-0764,38,Female,14000000,1,4.7,3,2,11,145,Yes,12,0,Desktop,Basic,Bali,0
+CUST-0765,42,Male,9800000,28,4.0,64,3,6,29,No,2,2,Desktop,Gold,Sulawesi,1
+CUST-0766,56,Female,9000000,12,14.4,27,10,10,129,No,6,3,Desktop,Basic,Bali,1
+CUST-0767,46,Male,19700000,6,9.7,3,3,10,119,No,10,1,Mobile,Silver,Sulawesi,0
+CUST-0768,26,Male,12800000,24,9.9,13,5,7,43,No,7,1,Tablet,Basic,Sulawesi,1
+CUST-0769,30,Male,10800000,24,19.4,23,7,6,83,Yes,1,0,Mobile,Basic,Jawa Timur,1
+CUST-0770,29,Female,11300000,4,18.0,7,2,7,119,No,1,0,Desktop,Silver,Sulawesi,0
+CUST-0771,48,Female,5800000,14,21.1,41,1,17,7,Yes,11,0,Mobile,Basic,Jabodetabek,1
+CUST-0772,59,Female,10400000,4,3.6,6,6,18,29,No,5,6,Desktop,Basic,Jawa Timur,0
+CUST-0773,31,Female,6300000,21,15.7,39,11,15,63,No,5,4,Desktop,Basic,Bali,1
+CUST-0774,26,Male,11600000,1,6.0,2,2,11,75,Yes,11,2,Mobile,Basic,Bali,0
+CUST-0775,27,Male,7000000,10,19.1,13,10,7,8,No,9,4,Mobile,Basic,Kalimantan,0
+CUST-0776,43,Female,13100000,6,21.4,7,7,16,81,No,6,7,Mobile,Gold,Bali,1
+CUST-0777,42,Male,13900000,3,8.5,5,3,7,39,Yes,12,1,Mobile,Basic,Bali,1
+CUST-0778,51,Male,15200000,12,15.1,18,10,3,85,No,4,8,Tablet,Silver,Jawa Barat,0
+CUST-0779,21,Female,12300000,8,6.5,9,9,7,59,No,7,2,Mobile,Silver,Sumatra,0
+CUST-0780,22,Male,11600000,2,5.8,2,2,18,123,No,8,0,Mobile,Silver,Jawa Timur,0
+CUST-0781,46,Male,11000000,4,12.6,5,5,15,77,No,9,6,Desktop,Basic,Bali,0
+CUST-0782,57,Female,23300000,9,17.0,23,4,15,162,Yes,8,7,Mobile,Gold,Sumatra,1
+CUST-0783,52,Male,9300000,22,13.0,30,10,14,29,No,2,7,Mobile,Gold,Bali,1
+CUST-0784,37,Male,19700000,15,8.5,41,2,6,28,No,3,4,Mobile,Basic,Bali,1
+CUST-0785,37,Male,12300000,5,8.1,5,5,12,44,No,9,2,Mobile,Basic,Bali,0
+CUST-0786,35,Male,20000000,16,20.7,27,5,4,79,Yes,5,5,Mobile,Basic,Sulawesi,0
+CUST-0787,18,Female,5500000,14,8.7,15,7,8,5,No,3,3,Desktop,Basic,Kalimantan,1
+CUST-0788,53,Male,16300000,20,11.8,27,1,2,63,Yes,11,7,Tablet,Silver,Jabodetabek,1
+CUST-0789,42,Female,8300000,20,13.5,13,1,1,164,Yes,8,5,Mobile,Basic,Bali,1
+CUST-0790,44,Male,18100000,19,7.6,21,8,2,113,Yes,9,8,Desktop,Basic,Sumatra,1
+CUST-0791,26,Male,18000000,23,16.1,31,5,14,55,Yes,7,3,Mobile,Basic,Sumatra,1
+CUST-0792,25,Female,10400000,26,11.5,19,8,1,132,Yes,9,6,Tablet,Gold,Kalimantan,1
+CUST-0793,49,Female,12400000,21,2.9,14,9,2,143,No,8,2,Desktop,Silver,Jawa Barat,0
+CUST-0794,30,Male,15700000,14,18.3,36,7,4,167,Yes,2,5,Mobile,Silver,Sulawesi,0
+CUST-0795,43,Female,3800000,27,9.5,14,3,10,110,Yes,3,5,Mobile,Silver,Jawa Timur,1
+CUST-0796,54,Male,7600000,5,5.7,4,1,0,256,No,0,2,Mobile,Gold,Kalimantan,0
+CUST-0797,32,Male,7700000,6,10.2,11,3,6,91,Yes,7,1,Desktop,Basic,Bali,1
+CUST-0798,21,Female,10500000,7,5.7,15,9,3,24,No,8,8,Mobile,Silver,Jawa Barat,0
+CUST-0799,56,Female,15300000,11,10.0,11,1,16,93,No,8,1,Tablet,Basic,Sulawesi,0
+CUST-0800,40,Female,20500000,27,2.8,51,3,2,167,No,6,7,Mobile,Gold,Kalimantan,1
+CUST-0801,33,Male,12200000,5,12.1,4,4,15,10,Yes,12,3,Desktop,Silver,Kalimantan,1
+CUST-0802,29,Male,15200000,26,15.2,59,1,5,8,No,4,6,Mobile,Gold,Sumatra,1
+CUST-0803,19,Male,9200000,29,11.1,32,6,1,139,Yes,9,8,Mobile,Basic,Kalimantan,0
+CUST-0804,25,Female,10800000,14,19.1,41,7,4,155,No,0,4,Mobile,Gold,Sumatra,1
+CUST-0805,60,Female,21000000,22,16.2,41,7,18,51,Yes,8,2,Desktop,Basic,Jawa Barat,1
+CUST-0806,57,Male,8200000,9,5.3,25,4,10,119,No,8,8,Mobile,Gold,Jawa Tengah,0
+CUST-0807,41,Male,12500000,30,18.9,64,10,1,51,No,0,2,Mobile,Silver,Jawa Timur,1
+CUST-0808,48,Female,7500000,28,18.2,65,7,6,117,No,8,7,Mobile,Basic,Kalimantan,1
+CUST-0809,29,Female,9300000,28,11.5,84,7,3,172,No,12,8,Mobile,Silver,Sulawesi,1
+CUST-0810,32,Female,17000000,4,12.8,6,2,11,79,No,8,1,Tablet,Gold,Jawa Tengah,0
+CUST-0811,50,Male,6900000,22,6.0,12,3,11,135,No,2,8,Mobile,Silver,Kalimantan,0
+CUST-0812,28,Female,7200000,22,4.9,51,9,7,39,No,9,6,Desktop,Basic,Sulawesi,1
+CUST-0813,51,Female,18700000,15,8.1,26,0,2,65,No,10,4,Mobile,Silver,Jawa Barat,1
+CUST-0814,28,Male,9900000,6,14.7,15,9,6,64,No,1,3,Tablet,Basic,Sulawesi,1
+CUST-0815,55,Male,7800000,5,15.3,14,5,0,283,Yes,4,8,Mobile,Silver,Bali,0
+CUST-0816,52,Female,7100000,29,21.6,57,4,1,98,No,4,1,Mobile,Basic,Jawa Tengah,1
+CUST-0817,49,Female,8000000,4,3.3,11,9,11,62,No,10,7,Desktop,Gold,Sulawesi,0
+CUST-0818,35,Female,13400000,11,10.1,31,4,11,22,Yes,11,7,Mobile,Basic,Sulawesi,1
+CUST-0819,24,Female,12200000,27,13.1,79,10,12,11,No,9,1,Mobile,Basic,Jawa Timur,1
+CUST-0820,44,Female,14700000,2,8.6,4,4,18,134,Yes,6,6,Desktop,Basic,Jawa Tengah,1
+CUST-0821,39,Male,8700000,14,17.9,36,4,11,175,Yes,3,4,Mobile,Basic,Bali,0
+CUST-0822,28,Male,12100000,28,12.7,55,11,12,90,No,2,7,Desktop,Basic,Jawa Timur,1
+CUST-0823,37,Male,19300000,3,14.6,6,6,15,164,Yes,6,3,Mobile,Silver,Kalimantan,1
+CUST-0824,28,Male,9100000,4,5.4,6,6,17,76,No,8,2,Mobile,Silver,Jawa Timur,1
+CUST-0825,56,Female,17600000,5,16.2,10,5,12,35,No,1,4,Mobile,Gold,Kalimantan,1
+CUST-0826,53,Male,13800000,9,2.0,11,11,7,63,No,7,3,Mobile,Basic,Jabodetabek,0
+CUST-0827,48,Female,10200000,18,22.0,21,6,5,133,No,10,6,Desktop,Silver,Kalimantan,1
+CUST-0828,33,Female,11900000,3,21.1,3,3,7,138,No,1,8,Desktop,Basic,Jawa Barat,0
+CUST-0829,56,Male,14800000,23,15.9,46,3,14,69,No,0,7,Mobile,Basic,Sulawesi,1
+CUST-0830,46,Male,18800000,16,19.3,17,1,11,17,No,4,4,Tablet,Silver,Bali,1
+CUST-0831,26,Female,7900000,15,7.9,26,5,7,146,No,8,6,Mobile,Basic,Kalimantan,1
+CUST-0832,40,Male,15800000,3,14.1,9,6,5,50,Yes,9,2,Desktop,Basic,Bali,0
+CUST-0833,39,Male,6200000,13,13.3,30,12,13,98,No,2,5,Mobile,Basic,Jawa Tengah,1
+CUST-0834,29,Female,10000000,8,8.7,24,10,2,87,No,1,8,Mobile,Gold,Jabodetabek,0
+CUST-0835,21,Female,6200000,1,21.3,3,0,0,203,Yes,0,5,Desktop,Gold,Jawa Timur,0
+CUST-0836,40,Male,18100000,30,4.7,62,9,5,113,No,12,2,Mobile,Silver,Bali,1
+CUST-0837,20,Male,16500000,10,20.7,8,5,5,152,No,1,7,Mobile,Basic,Kalimantan,1
+CUST-0838,42,Female,20400000,22,12.9,32,3,11,37,Yes,7,3,Desktop,Basic,Jabodetabek,0
+CUST-0839,48,Male,17500000,3,15.1,6,6,18,148,No,8,6,Desktop,Silver,Sumatra,1
+CUST-0840,58,Female,10100000,13,3.2,7,7,3,83,No,9,6,Mobile,Gold,Sumatra,1
+CUST-0841,21,Male,7500000,3,7.8,9,2,10,13,No,0,4,Mobile,Basic,Jabodetabek,1
+CUST-0842,50,Male,11400000,22,15.8,24,1,14,48,No,11,5,Mobile,Basic,Jawa Timur,1
+CUST-0843,57,Male,5200000,13,5.7,13,4,0,351,Yes,5,2,Tablet,Silver,Kalimantan,1
+CUST-0844,56,Male,13100000,9,19.6,17,10,18,161,Yes,10,4,Mobile,Basic,Sulawesi,1
+CUST-0845,30,Female,8300000,1,14.3,2,0,14,33,No,3,1,Mobile,Basic,Bali,1
+CUST-0846,34,Female,8600000,10,7.3,23,4,3,31,Yes,3,1,Mobile,Basic,Jawa Tengah,1
+CUST-0847,20,Female,11000000,4,6.2,8,2,2,178,No,3,6,Mobile,Basic,Jawa Tengah,0
+CUST-0848,50,Male,15700000,24,8.0,48,0,4,88,No,4,2,Mobile,Basic,Jabodetabek,1
+CUST-0849,27,Female,11400000,8,5.3,10,5,14,7,No,1,3,Mobile,Basic,Jawa Tengah,1
+CUST-0850,22,Female,11600000,1,14.2,1,1,10,95,Yes,1,3,Mobile,Basic,Jabodetabek,0
+CUST-0851,54,Male,17700000,25,14.4,21,0,15,147,No,4,6,Mobile,Silver,Bali,0
+CUST-0852,47,Female,19500000,5,10.8,7,3,4,74,No,2,6,Tablet,Gold,Kalimantan,0
+CUST-0853,45,Female,7000000,15,9.9,41,3,12,33,No,5,3,Tablet,Basic,Sulawesi,0
+CUST-0854,47,Female,9300000,22,9.7,57,8,6,63,Yes,3,3,Tablet,Silver,Kalimantan,1
+CUST-0855,53,Female,9700000,10,5.9,9,7,3,139,No,4,6,Mobile,Basic,Jawa Tengah,0
+CUST-0856,46,Male,14300000,13,13.1,17,4,18,40,No,9,3,Mobile,Basic,Jawa Timur,0
+CUST-0857,26,Female,9000000,30,17.1,82,11,1,174,Yes,1,1,Mobile,Gold,Jabodetabek,0
+CUST-0858,40,Male,15200000,7,7.8,5,5,10,150,No,7,7,Mobile,Basic,Sumatra,1
+CUST-0859,53,Male,18900000,5,4.8,3,3,13,41,No,10,7,Desktop,Basic,Jawa Timur,1
+CUST-0860,46,Male,15400000,5,19.5,9,6,15,44,No,9,5,Tablet,Silver,Jawa Tengah,1
+CUST-0861,19,Female,20500000,19,8.5,30,1,11,18,Yes,9,4,Desktop,Gold,Jawa Barat,1
+CUST-0862,58,Female,8700000,26,20.9,23,5,15,5,No,9,6,Tablet,Basic,Sumatra,1
+CUST-0863,35,Male,11200000,29,4.9,44,11,9,68,Yes,6,5,Mobile,Silver,Bali,1
+CUST-0864,57,Male,15000000,1,7.7,1,1,12,100,Yes,10,4,Desktop,Basic,Sulawesi,0
+CUST-0865,39,Male,20400000,24,6.9,24,7,9,69,Yes,7,1,Desktop,Gold,Jawa Barat,1
+CUST-0866,33,Male,7400000,3,4.7,4,4,2,20,Yes,0,5,Desktop,Silver,Jawa Tengah,0
+CUST-0867,47,Female,16100000,4,14.1,2,2,4,52,No,1,2,Mobile,Gold,Jabodetabek,0
+CUST-0868,23,Female,9100000,17,5.4,20,11,15,155,No,7,4,Desktop,Silver,Jabodetabek,1
+CUST-0869,50,Male,6000000,7,6.9,20,9,6,180,Yes,12,1,Mobile,Silver,Jawa Timur,1
+CUST-0870,56,Female,11400000,10,6.0,13,5,7,136,Yes,10,4,Mobile,Basic,Jabodetabek,1
+CUST-0871,40,Male,13100000,27,10.3,70,0,2,82,No,5,1,Mobile,Silver,Kalimantan,1
+CUST-0872,49,Female,15600000,11,12.7,28,3,7,151,Yes,11,5,Mobile,Gold,Kalimantan,0
+CUST-0873,43,Female,18000000,15,10.8,16,11,12,108,No,2,5,Mobile,Gold,Jawa Tengah,1
+CUST-0874,60,Male,7100000,6,5.9,3,3,15,39,Yes,3,0,Mobile,Basic,Sumatra,1
+CUST-0875,49,Female,10400000,28,4.8,21,5,3,18,No,11,7,Mobile,Basic,Bali,1
+CUST-0876,37,Male,9300000,10,15.5,18,9,3,154,Yes,4,5,Desktop,Silver,Jawa Tengah,1
+CUST-0877,48,Male,4400000,12,10.0,12,5,7,81,No,7,4,Mobile,Basic,Kalimantan,0
+CUST-0878,58,Male,14600000,20,6.4,25,7,18,121,No,5,8,Desktop,Basic,Jawa Tengah,0
+CUST-0879,23,Female,10800000,29,19.8,48,1,14,100,No,12,4,Desktop,Basic,Jabodetabek,1
+CUST-0880,40,Female,12200000,26,7.1,53,7,10,155,No,3,3,Tablet,Silver,Jawa Barat,1
+CUST-0881,21,Male,11700000,17,7.3,32,6,0,196,Yes,2,4,Mobile,Silver,Sulawesi,0
+CUST-0882,27,Female,13200000,18,4.7,37,12,10,28,No,7,4,Mobile,Silver,Sumatra,1
+CUST-0883,26,Female,20900000,4,2.6,7,7,15,95,Yes,11,6,Mobile,Silver,Kalimantan,0
+CUST-0884,20,Female,9100000,25,13.2,19,11,4,128,Yes,1,2,Mobile,Basic,Jawa Timur,1
+CUST-0885,41,Female,9300000,14,8.5,11,7,12,140,Yes,6,6,Desktop,Basic,Jawa Barat,1
+CUST-0886,34,Male,8100000,21,15.5,11,0,7,123,Yes,3,3,Tablet,Gold,Jawa Tengah,1
+CUST-0887,38,Female,15400000,22,9.6,43,12,9,127,Yes,11,6,Mobile,Basic,Jabodetabek,1
+CUST-0888,23,Female,11500000,27,4.9,40,2,17,2,No,11,4,Mobile,Basic,Sulawesi,1
+CUST-0889,30,Female,9200000,11,19.9,17,1,9,116,Yes,9,8,Desktop,Basic,Jawa Barat,1
+CUST-0890,31,Male,15500000,24,16.8,65,11,6,152,No,5,7,Mobile,Silver,Sumatra,1
+CUST-0891,19,Female,4200000,27,5.2,55,3,15,100,No,7,6,Mobile,Basic,Bali,0
+CUST-0892,60,Male,5900000,4,19.6,2,2,1,3,No,0,4,Mobile,Silver,Jawa Tengah,1
+CUST-0893,41,Male,13500000,14,16.7,30,1,8,107,No,4,0,Desktop,Basic,Sumatra,0
+CUST-0894,31,Male,19500000,24,21.0,62,0,15,45,Yes,1,3,Mobile,Gold,Sumatra,1
+CUST-0895,54,Female,5600000,23,4.6,15,6,12,8,Yes,6,7,Mobile,Gold,Jabodetabek,1
+CUST-0896,36,Female,7700000,9,2.0,12,3,7,177,Yes,0,0,Desktop,Silver,Sulawesi,0
+CUST-0897,49,Male,14700000,24,2.5,35,1,11,117,No,8,2,Mobile,Gold,Jawa Tengah,1
+CUST-0898,55,Female,9700000,12,17.2,10,10,15,173,No,5,6,Mobile,Basic,Jawa Tengah,1
+CUST-0899,40,Female,10700000,18,19.2,19,0,10,130,No,10,2,Mobile,Basic,Jawa Tengah,0
+CUST-0900,31,Female,6000000,14,19.6,39,8,1,134,Yes,0,4,Tablet,Silver,Jawa Tengah,0
+CUST-0901,39,Female,6600000,24,18.6,35,8,12,134,No,6,3,Mobile,Silver,Jawa Barat,1
+CUST-0902,30,Male,18700000,17,17.9,39,2,2,178,No,3,6,Mobile,Basic,Jawa Barat,0
+CUST-0903,30,Male,4300000,10,4.0,10,10,2,18,Yes,1,6,Tablet,Silver,Jabodetabek,1
+CUST-0904,31,Female,10400000,19,20.4,49,9,18,11,No,0,7,Mobile,Basic,Bali,1
+CUST-0905,42,Male,10300000,19,14.2,31,10,15,7,Yes,7,1,Mobile,Basic,Jawa Barat,1
+CUST-0906,24,Female,9800000,11,6.4,20,0,10,80,No,11,7,Mobile,Basic,Jabodetabek,1
+CUST-0907,55,Male,20100000,15,2.9,18,7,8,179,No,12,8,Desktop,Basic,Jawa Barat,0
+CUST-0908,36,Male,5100000,20,8.3,17,10,4,20,Yes,7,3,Mobile,Silver,Jawa Tengah,1
+CUST-0909,20,Female,7500000,11,19.2,23,7,7,114,No,1,1,Mobile,Basic,Jabodetabek,0
+CUST-0910,19,Female,13300000,4,10.1,2,2,13,143,No,1,1,Mobile,Gold,Kalimantan,0
+CUST-0911,50,Male,19100000,29,4.3,17,2,2,147,Yes,3,7,Desktop,Basic,Sumatra,0
+CUST-0912,55,Female,6600000,2,6.3,2,2,4,180,Yes,5,0,Mobile,Basic,Sumatra,0
+CUST-0913,18,Female,18300000,5,8.1,5,5,6,49,No,7,7,Mobile,Basic,Jawa Barat,1
+CUST-0914,22,Female,11500000,3,13.1,4,4,13,161,Yes,3,4,Mobile,Silver,Jabodetabek,0
+CUST-0915,43,Male,7600000,24,20.6,37,7,7,33,No,12,8,Desktop,Silver,Jawa Tengah,1
+CUST-0916,22,Female,12800000,14,2.9,12,11,4,165,Yes,4,6,Mobile,Silver,Kalimantan,1
+CUST-0917,52,Female,19500000,28,20.9,79,7,12,177,No,8,2,Mobile,Basic,Bali,1
+CUST-0918,22,Female,13200000,30,7.1,51,9,16,59,Yes,5,3,Mobile,Basic,Sumatra,1
+CUST-0919,39,Female,8600000,20,10.2,52,3,4,177,Yes,10,5,Desktop,Basic,Jawa Timur,1
+CUST-0920,36,Male,7800000,26,14.5,56,2,15,96,Yes,7,4,Tablet,Basic,Kalimantan,1
+CUST-0921,56,Male,8300000,13,18.2,31,0,2,49,No,4,7,Mobile,Gold,Sumatra,1
+CUST-0922,45,Female,12700000,16,10.5,28,1,4,47,Yes,12,0,Mobile,Basic,Jawa Barat,1
+CUST-0923,35,Male,16000000,30,16.7,69,3,1,170,No,0,1,Mobile,Silver,Sumatra,1
+CUST-0924,56,Female,19800000,12,18.7,10,0,17,150,Yes,3,2,Desktop,Silver,Jawa Timur,1
+CUST-0925,19,Male,6200000,24,14.1,29,12,15,32,Yes,6,3,Mobile,Silver,Jawa Tengah,1
+CUST-0926,60,Female,10500000,28,13.8,63,7,6,60,Yes,1,6,Desktop,Basic,Sulawesi,1
+CUST-0927,42,Male,11900000,9,5.7,25,7,13,135,Yes,0,7,Mobile,Basic,Bali,0
+CUST-0928,56,Female,7300000,13,5.7,26,5,12,71,Yes,4,3,Mobile,Gold,Jabodetabek,0
+CUST-0929,54,Male,13500000,3,10.8,1,1,18,89,Yes,0,7,Mobile,Basic,Sulawesi,1
+CUST-0930,41,Female,11000000,6,6.0,9,0,12,94,Yes,3,1,Desktop,Basic,Jabodetabek,1
+CUST-0931,51,Female,10700000,10,4.4,18,4,5,59,Yes,2,8,Mobile,Gold,Jabodetabek,0
+CUST-0932,29,Female,12000000,14,19.8,22,0,6,155,No,1,1,Mobile,Silver,Jawa Barat,0
+CUST-0933,53,Female,14800000,5,12.4,4,3,0,203,No,12,4,Mobile,Basic,Jabodetabek,0
+CUST-0934,26,Male,17800000,27,9.0,48,7,7,117,Yes,1,3,Mobile,Silver,Jabodetabek,1
+CUST-0935,42,Male,3300000,15,12.3,38,10,12,141,No,6,8,Mobile,Silver,Kalimantan,1
+CUST-0936,43,Female,11700000,14,4.9,38,2,1,53,Yes,5,4,Mobile,Gold,Sulawesi,1
+CUST-0937,41,Male,9000000,7,16.9,9,6,4,116,No,12,2,Mobile,Basic,Jawa Timur,0
+CUST-0938,34,Female,10000000,23,11.0,67,3,14,34,Yes,0,3,Tablet,Gold,Jawa Barat,1
+CUST-0939,21,Female,10900000,13,19.7,33,1,9,91,No,8,7,Mobile,Gold,Bali,1
+CUST-0940,50,Male,4100000,4,4.5,10,4,1,7,No,10,8,Mobile,Basic,Kalimantan,0
+CUST-0941,47,Female,13100000,10,9.0,30,8,18,32,No,12,7,Mobile,Basic,Jawa Barat,1
+CUST-0942,39,Female,15000000,21,7.0,19,12,6,24,No,4,6,Mobile,Basic,Jabodetabek,0
+CUST-0943,30,Female,12300000,14,17.9,16,6,17,146,Yes,3,0,Tablet,Basic,Jabodetabek,1
+CUST-0944,47,Male,19700000,16,3.8,37,12,10,158,No,5,7,Tablet,Basic,Kalimantan,1
+CUST-0945,38,Male,13900000,27,16.2,79,10,8,153,No,3,3,Desktop,Basic,Sumatra,1
+CUST-0946,43,Male,20800000,10,17.9,13,1,4,143,Yes,12,3,Desktop,Basic,Jawa Tengah,0
+CUST-0947,52,Female,10200000,13,10.1,27,4,2,63,Yes,7,1,Desktop,Gold,Jabodetabek,1
+CUST-0948,48,Male,9200000,12,3.9,13,7,15,102,No,6,6,Desktop,Basic,Jawa Tengah,1
+CUST-0949,56,Female,12700000,28,3.2,24,1,0,158,No,7,1,Tablet,Silver,Jawa Tengah,1
+CUST-0950,26,Female,22500000,12,15.4,35,11,11,171,No,0,2,Desktop,Basic,Jabodetabek,0
+CUST-0951,23,Male,13000000,27,20.4,34,6,15,28,Yes,4,8,Mobile,Silver,Jawa Tengah,1
+CUST-0952,59,Male,11300000,8,15.6,5,5,10,171,Yes,7,7,Mobile,Basic,Sumatra,1
+CUST-0953,43,Female,16500000,8,17.8,13,10,10,54,Yes,2,2,Mobile,Basic,Jawa Barat,1
+CUST-0954,22,Female,15700000,23,8.1,26,11,15,112,Yes,10,8,Desktop,Basic,Jawa Timur,1
+CUST-0955,59,Male,9600000,13,5.4,10,0,1,65,Yes,7,7,Desktop,Basic,Kalimantan,0
+CUST-0956,45,Female,21000000,25,13.1,35,0,5,65,Yes,7,5,Mobile,Gold,Jawa Timur,1
+CUST-0957,49,Female,19100000,24,5.2,14,12,0,281,Yes,5,5,Mobile,Basic,Jawa Timur,1
+CUST-0958,50,Female,11800000,29,12.3,39,6,1,117,No,9,8,Mobile,Gold,Bali,1
+CUST-0959,39,Male,10100000,21,21.3,14,7,13,119,No,9,3,Desktop,Silver,Jawa Timur,1
+CUST-0960,20,Male,13900000,19,6.7,25,0,16,59,Yes,7,3,Mobile,Basic,Jawa Barat,1
+CUST-0961,35,Female,4300000,28,21.0,53,12,1,128,No,3,8,Desktop,Basic,Jawa Barat,1
+CUST-0962,39,Male,12000000,7,1.8,16,1,10,166,Yes,7,0,Mobile,Gold,Sumatra,0
+CUST-0963,36,Female,10200000,29,10.2,34,5,3,74,Yes,8,8,Mobile,Basic,Jawa Tengah,1
+CUST-0964,33,Male,15900000,26,17.0,47,2,3,116,Yes,8,8,Mobile,Basic,Sumatra,1
+CUST-0965,40,Male,9400000,13,18.0,22,11,0,353,No,12,1,Tablet,Basic,Kalimantan,1
+CUST-0966,48,Female,4800000,28,9.5,69,1,16,104,Yes,3,7,Desktop,Silver,Jawa Barat,1
+CUST-0967,32,Female,12100000,15,9.4,30,3,1,10,No,0,5,Mobile,Silver,Kalimantan,0
+CUST-0968,38,Female,6100000,27,3.5,79,8,3,152,Yes,7,8,Tablet,Silver,Kalimantan,1
+CUST-0969,20,Female,8200000,18,18.4,27,0,3,15,No,10,2,Desktop,Silver,Jawa Tengah,0
+CUST-0970,51,Female,5900000,10,16.6,18,0,0,192,Yes,11,1,Desktop,Gold,Jawa Barat,1
+CUST-0971,24,Female,15700000,11,19.7,10,9,6,150,No,3,0,Mobile,Silver,Jawa Barat,1
+CUST-0972,52,Female,19100000,22,7.6,36,12,1,80,No,6,1,Desktop,Basic,Jabodetabek,1
+CUST-0973,24,Male,6400000,16,2.4,31,6,17,28,Yes,9,8,Desktop,Basic,Kalimantan,1
+CUST-0974,24,Male,10900000,24,16.0,22,11,16,62,No,0,8,Desktop,Basic,Jawa Timur,1
+CUST-0975,33,Male,10400000,20,15.2,22,8,9,89,Yes,9,6,Desktop,Basic,Jawa Timur,1
+CUST-0976,34,Female,3400000,4,9.8,5,5,8,177,Yes,2,1,Tablet,Basic,Jabodetabek,0
+CUST-0977,33,Male,15000000,22,9.6,24,4,3,148,Yes,3,1,Desktop,Basic,Jawa Barat,1
+CUST-0978,59,Male,18000000,11,21.5,17,10,16,175,Yes,10,3,Desktop,Basic,Sulawesi,1
+CUST-0979,60,Male,11200000,9,10.5,12,0,13,119,Yes,12,0,Desktop,Basic,Jawa Timur,1
+CUST-0980,35,Male,10400000,1,11.2,3,1,18,117,Yes,10,3,Mobile,Silver,Sumatra,0
+CUST-0981,42,Female,7200000,8,10.5,8,0,7,166,No,3,8,Mobile,Gold,Jawa Barat,1
+CUST-0982,24,Female,17800000,17,17.9,33,0,2,146,No,1,3,Desktop,Basic,Jawa Timur,0
+CUST-0983,60,Male,13200000,17,1.6,9,5,17,108,No,0,7,Mobile,Basic,Sumatra,0
+CUST-0984,35,Male,13200000,22,18.8,49,9,18,92,Yes,7,3,Desktop,Basic,Kalimantan,1
+CUST-0985,33,Female,11200000,14,21.1,8,8,2,27,No,2,3,Mobile,Basic,Bali,1
+CUST-0986,53,Female,14700000,8,16.6,10,5,3,10,Yes,9,6,Mobile,Basic,Bali,1
+CUST-0987,23,Female,19700000,20,3.9,26,12,17,162,No,3,0,Mobile,Basic,Jawa Tengah,1
+CUST-0988,49,Male,16300000,29,8.3,25,8,18,59,No,4,0,Mobile,Basic,Kalimantan,1
+CUST-0989,53,Male,4700000,4,21.6,11,0,8,50,Yes,2,3,Desktop,Silver,Jawa Timur,1
+CUST-0990,21,Female,8000000,5,2.1,13,11,6,94,No,12,4,Desktop,Basic,Jawa Barat,0
+CUST-0991,28,Female,9700000,6,9.2,8,8,13,28,Yes,2,3,Mobile,Basic,Sulawesi,1
+CUST-0992,51,Female,18500000,6,18.5,9,7,13,45,No,12,7,Mobile,Basic,Jawa Timur,1
+CUST-0993,19,Male,10100000,13,17.3,35,1,18,30,No,2,0,Mobile,Silver,Jawa Barat,0
+CUST-0994,26,Male,11600000,18,19.5,17,3,1,131,No,8,1,Mobile,Basic,Kalimantan,1
+CUST-0995,23,Female,8400000,18,4.3,20,0,13,126,No,3,2,Desktop,Basic,Jawa Barat,1
+CUST-0996,58,Male,15100000,11,10.9,26,4,10,8,Yes,0,0,Desktop,Silver,Jabodetabek,1
+CUST-0997,28,Male,6000000,7,11.4,6,6,17,166,Yes,12,0,Desktop,Gold,Kalimantan,0
+CUST-0998,59,Female,15400000,9,4.8,21,2,18,139,No,7,8,Desktop,Basic,Jawa Tengah,0
+CUST-0999,36,Male,9000000,16,2.3,35,7,0,131,No,0,4,Desktop,Basic,Kalimantan,1
+CUST-1000,27,Female,9700000,4,6.3,4,4,8,131,Yes,5,5,Desktop,Basic,Jawa Tengah,0
